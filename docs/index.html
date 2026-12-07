@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brief de l’après-midi</title>
+<title>Brief du matin</title>
 <base target="_blank">
 <link rel="manifest" href="/brief-toulouse/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/brief-toulouse/icon-180.png">
@@ -166,8 +166,6 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
   .sc { font-size: 26px; }
   .team { font-size: 15px; }
 }
-.themes.culture.three { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 640px) { .themes.culture.three { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -189,102 +187,113 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     </svg>
     <b>Brief</b>
   </div>
-  <p class="daydate">Vendredi · 4 décembre 2026</p>
-  <h1>Une fin de journée sans rendez-vous, avec un air qui s’alourdit peu à peu en soirée.</h1>
+  <p class="daydate">Lundi · 7 décembre 2026</p>
+  <h1>Une journée sans rendez-vous, sous un ciel couvert et un air frais autour de 7 °C.</h1>
 
-  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La fin de journée dessinée comme une eau calme : voile de nuages, puis lune le soir.">
+  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La journée dessinée comme une eau calme : voile de nuages le matin, ciel couvert l’après-midi, lune voilée le soir.">
     <path class="thin" d="M84 52 h78 M104 64 h92 M70 76 h60"/>
-    <path class="thin" d="M360 56 h80 M380 68 h96"/>
-    <circle class="sun" cx="700" cy="58" r="14"/>
-    <path class="thin" d="M672 84 h56 M684 96 h44"/>
+    <path class="thin" d="M360 54 h80 M380 66 h92 M350 78 h70"/>
+    <path class="thin" d="M480 96 h40 M500 106 h30"/>
+    <path class="sun" d="M700 40 a22 22 0 1 0 22 30 a17 17 0 1 1 -22 -30 z"/>
+    <path class="thin" d="M650 84 h92 M670 96 h60"/>
     <path class="stroke" d="M0 128 C 50 125, 90 131, 140 128 S 230 125, 280 128 S 370 131, 420 127 S 510 125, 560 128 S 650 131, 700 128 S 790 125, 840 128"/>
   </svg>
 
   <div class="acts">
-    <div class="act"><b>16h30 – 18h</b><p>L’air est encore correct, indice 37 à 16h : le meilleur moment pour sortir.</p></div>
-    <div class="act"><b>18h – 21h</b><p>L’indice grimpe à 46 à 18h puis 50 à 20h, avec les particules fines en tête.</p></div>
-    <div class="act"><b>21h et après</b><p>L’air reste moyen toute la nuit, entre 45 et 48, jusqu’à samedi matin.</p></div>
+    <div class="act"><b>7h – 12h</b><p>6 à 7 °C sous un ciel couvert, avec un souffle de nord-ouest d’environ 5 km/h.</p></div>
+    <div class="act"><b>12h – 18h</b><p>Le plus doux de la journée, 7 à 8 °C, toujours sous les nuages et sans pluie annoncée.</p></div>
+    <div class="act"><b>18h et après</b><p>Le thermomètre redescend vers 5 °C dans la nuit, ciel couvert.</p></div>
   </div>
 </div></div>
 
 <div class="band bottom"><div class="inner">
-  <p class="calm">Rien à signaler : aucun calendrier ni messagerie n'alimente ce brief.</p>
-
+  <p class="calm">Rien à signaler : aucun calendrier ni messagerie n’alimente ce brief.</p>
+  <section>
+    <h2>Météo à Toulouse</h2>
+    <div class="wx">
+      <div><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M7 19 h12 a4 4 0 0 0 0 -8 a6 6 0 0 0 -11.5 -1 a4.5 4.5 0 0 0 -0.5 9 z"/></svg><span class="lbl">Matin</span><span class="big">6<small>–7 °C</small></span><span class="sub">Ciel couvert, 0 % de pluie</span></div>
+      <div><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M7 19 h12 a4 4 0 0 0 0 -8 a6 6 0 0 0 -11.5 -1 a4.5 4.5 0 0 0 -0.5 9 z"/></svg><span class="lbl">Après-midi</span><span class="big">7<small>–8 °C</small></span><span class="sub">Couvert, 0 % de pluie</span></div>
+      <div><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 10 h14 a3 3 0 1 0 -3 -3"/><path d="M3 15 h18 a3 3 0 1 1 -3 3"/><path d="M3 20 h8"/></svg><span class="lbl">Vent de nord-ouest</span><span class="big">5<small> km/h</small></span><span class="sub">Rafales jusqu’à 14 km/h</span></div>
+    </div>
+    <p>Le soir, de 6 °C à 19h à 5 °C vers minuit, toujours couvert et sans pluie, <a href="https://open-meteo.com/">selon Open-Meteo</a>.</p>
+  </section>
   <section>
     <h2>Actualités du jour</h2>
     <div class="une">
       <span class="tag">À la une · Monde</span>
-      <span class="t">Cinq morts dans une explosion sur le site nucléaire russe de Sarov</span>
-      <p>Rosatom parle d’un atelier de fabrication de munitions et écarte tout risque de récidive, alors que Zelensky dit avoir visé des installations de la région de Nijni Novgorod, <a href="https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html">selon franceinfo</a>.</p>
+      <span class="t">Eisenkot dit pouvoir former le gouvernement israélien</span>
+      <p>L’ancien général centriste a sept jours pour obtenir la confiance de la Knesset ; s’il y parvient, il succédera à Benyamin Nétanyahou comme quinzième premier ministre, <a href="https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html">selon franceinfo</a>.</p>
     </div>
     <ol class="news">
-      <li><div><span class="tag">Monde</span><span class="t">Un faux échange Macron–Burnham embrase la diplomatie</span>
-        Paris et Londres parlent de « faux grossier » ; le Kremlin n’y croit pas et ne voit pas comment négocier avec les Européens, <a href="https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html">d’après Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Hommage national aux victimes de l’attentat de Trappes</span>
-        Sébastien Lecornu a présidé la cérémonie aux Invalides, avant une marche citoyenne à Paris, <a href="https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Les Européens durcissent les sanctions sur la flotte fantôme</span>
-        Une quarantaine de pays réunis à Paris veulent freiner les ventes de pétrole russe qui financent la guerre, <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">L’OCDE relève la croissance mondiale, pas celle de la France</span>
-        3,2 % attendus en 2026 dans le monde, contre 2,9 % en septembre ; la prévision française est abaissée, <a href="https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html">d’après franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Données de 4 millions de patients exposées à Bordeaux</span>
-        Les auteurs de la cyberattaque contre le CHU revendiquent l’extraction de fiches d’identité et de millions de prescriptions, <a href="https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Le Giec obtient un budget mais pas de calendrier</span>
-        Les pays membres adoptent un budget de travail, tandis que la date des prochains rapports reste bloquée, <a href="https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html">selon Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Les pompiers professionnels manifestent devant les préfectures</span>
-        En grève jusqu’en février, ils réclament de meilleures conditions de travail et un financement durable des Sdis, <a href="https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html">d’après franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Lisnard bouscule la campagne d’Édouard Philippe</span>
-        Les équipes de l’ancien Premier ministre s’interrogent sur la stratégie face à la popularité du maire de Cannes à droite, <a href="https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html">selon Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Échauffourées au Liban lors de manifestations du Hezbollah</span>
-        Le mouvement dénonce la saisie d’une demi-tonne d’explosifs confiée à la plus haute juridiction du pays, <a href="https://www.lemonde.fr/international/article/2026/12/04/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees_6818255_3210.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Des annonces pour les lycéens et étudiants lundi</span>
-        Le Premier ministre tiendra une conférence de presse alors que la jeunesse est mobilisée depuis plus de deux mois, <a href="https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Les lycéens bloqués attendent de nouvelles annonces</span>
+        Sébastien Lecornu doit parler aujourd’hui ; une première série de mesures, le 26 octobre, promettait la fin de Parcoursup dès 2028 et 15 000 places dans le supérieur, <a href="https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html">selon franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Bolloré jugé à Paris pour corruption au Togo</span>
+        Le procès s’ouvre aujourd’hui ; le milliardaire, qui encourt dix ans de prison, est soupçonné d’avoir corrompu Faure Gnassingbé pour obtenir des contrats portuaires, <a href="https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Glucksmann lance sa campagne à La Villette</span>
+        Sa campagne compte 12 000 personnes dimanche à Paris, pour un premier grand meeting censé donner de l’élan à la présidentielle, <a href="https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html">selon franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Le Pen et Meloni se rapprochent à Rome, sans l’afficher</span>
+        Déjeuner et discours à la fête du parti de la présidente du conseil italien, mais aucune mise en scène de la rencontre, <a href="https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html">relève Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">757 communes sous le quota de logements sociaux</span>
+        La Fondation pour le logement publie son bilan de la loi SRU pour 2023-2025 : les communes sous les 20 à 25 % devaient rattraper leur retard, <a href="https://www.lemonde.fr/societe/article/2026/12/07/creation-de-logements-sociaux-757-communes-ne-respectent-pas-la-loi-sru_6819071_3224.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Les recherches du vol MH370 reprennent</span>
+        Douze ans après la disparition du Boeing de Malaysia Airlines et de ses 239 personnes à bord, les opérations repartent dans l’océan Indien, <a href="https://www.franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html">rapporte franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Un F-16 américain abattu par erreur près de l’Iran</span>
+        Washington indique qu’un autre appareil américain l’a ciblé, dans un environnement « très dynamique », <a href="https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Wall Street ouvre 23 heures sur 24</span>
+        Dès aujourd’hui, la séance étendue vise à séduire les investisseurs étrangers face aux Bourses asiatiques, au risque de variations de prix inattendues, <a href="https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html">explique Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Au moins 80 morts dans des attaques au Nigeria</span>
+        Les violences de jeudi et vendredi, dans l’État de Plateau, pèsent sur la campagne des élections générales, <a href="https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts">d’après France 24</a>.</div></li>
     </ol>
   </section>
-
   <section>
     <h2>Sport</h2>
     <div class="scores">
       <div class="score">
-        <div class="podium"><span><b>1</b>États-Unis</span><span class="p2"><b>2</b>France</span></div>
-        <p class="score-note">Natation, Mondiaux en petit bassin : lancé par un troisième record du monde de Léon Marchand, le relais 4 × 200 m nage libre français prend l’argent derrière les Américains, <a href="https://www.franceinfo.fr/sports/natation/leon-marchand/l-equipe-de-france-lancee-par-leon-marchand-remporte-l-argent-sur-le-4x200-m-nage-libre_8314542.html">selon franceinfo</a>.</p>
+        <span class="team r">Marseille</span>
+        <span class="sc big">1 <span class="lose">– 0</span></span>
+        <span class="team l">Nice</span>
+        <p class="score-note">Ligue 1 : Højbjerg offre la victoire à l’OM à la 94e minute et le club prend la deuxième place, <a href="https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html">selon franceinfo</a>.</p>
       </div>
       <div class="score">
-        <div class="podium"><span><b>1</b>Einar Hedegart</span><span class="p2"><b>2</b>Philipp Nawrath</span><span class="p2"><b>3</b>Éric Perrot</span></div>
-        <p class="score-note">Biathlon, sprint d’Hochfilzen : première victoire en Coupe du monde pour le Norvégien, le Français monte sur le podium, <a href="https://www.lequipe.fr/Biathlon/Actualites/Le-norvegien-einar-hedegart-s-offre-le-sprint-d-hochfilzen-eric-perrot-troisieme/1748447#at_medium=RSS_feeds">d’après L’Équipe</a>.</p>
+        <div class="mini"><span><b>Lakers 117</b> – 113 Thunder</span><span><b>Rennes 4</b> – 3 Brest</span></div>
+        <p class="score-note">Les Lakers l’emportent à Oklahoma City malgré un Doncic touché au mollet (<a href="https://www.lequipe.fr/Basket/Actualites/Les-los-angeles-lakers-d-un-luka-doncic-diminue-s-imposent-a-oklahoma-city-et-plongent-un-peu-plus-le-thunder-dans-la-crise/1749013">L’Équipe</a>) ; derby breton animé à Rennes, qui coupe la série de quatre succès brestois (<a href="https://www.lequipe.fr/Football/Actualites/-on-a-livre-une-belle-bataille-apres-un-derby-breton-assez-fou-brest-a-fait-face-a-ses-limites-en-ligue-1/1748963">L’Équipe</a>).</p>
       </div>
       <div class="score">
-        <p class="score-note">Cyclisme : les quatre premiers jours du Tour de France 2028, au départ de Reims, sont dévoilés, avec un sprint pour le maillot jaune, <a href="https://www.franceinfo.fr/tour-de-france/un-sprint-pour-le-maillot-jaune-puis-des-terrains-vallonnes-et-des-chemins-blancs-le-trace-des-premieres-etapes-du-tour-de-france-2028-devoile_8314743.html">selon franceinfo</a>.</p>
+        <p class="score-note" style="margin-top:0">Natation : derrière Léon Marchand et Maxime Grousset, la France termine troisième nation au tableau des médailles des Mondiaux en petit bassin, à Pékin, <a href="https://www.franceinfo.fr/sports/natation/championnats-du-monde/derriere-les-locomotives-leon-marchand-et-maxime-grousset-une-equipe-de-france-a-deux-vitesses-boucle-ses-championnats-du-monde-en-petit-bassin_8316933.html">selon franceinfo</a>.</p>
       </div>
     </div>
   </section>
-
   <section>
     <h2>Sciences, économie et IA</h2>
     <div class="themes">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="2"/><ellipse cx="13" cy="13" rx="10" ry="4"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(60 13 13)"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(120 13 13)"/></svg>Sciences</header>
-        <article><span class="tag">Climat</span><span class="t">Un El Niño jamais vu</span>
-          L’épisode en cours dépasse les limites des échelles de suivi et passe pour le plus puissant jamais observé, selon l’ONU, <a href="https://www.sciencesetavenir.fr/nature-environnement/el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_196679?xtor=RSS-15">rapporte Sciences et Avenir</a>.</article>
-        <article><span class="tag">Environnement</span><span class="t">Moins de glace en Barents, plus de blé à l’Est</span>
-          Le recul de la banquise en fin d’hiver va de pair avec de meilleures récoltes en Europe de l’Est et un léger repli à l’Ouest, <a href="https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Climat</span><span class="t">El Niño dépasse les échelles</span>
+          L’épisode en cours atteint une intensité sans précédent, au point de sortir des limites des échelles de suivi ; l’ONU le juge le plus puissant jamais observé, <a href="https://www.sciencesetavenir.fr/nature-environnement/el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_196679">selon Sciences et Avenir</a>.</article>
         <article><span class="tag">Archéologie</span><span class="t">Yotzin, l’un des plus anciens Américains</span>
-          Ce chasseur-cueilleur d’il y a 13 000 ans, trouvé près de Mexico, éclaire le peuplement du continent, <a href="https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4">d’après Sciences et Avenir</a>.</article>
+          Le squelette trouvé près de Mexico compte parmi les plus anciens de Mésoamérique et pourrait éclairer le peuplement du continent, <a href="https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648">explique Sciences et Avenir</a>.</article>
+        <article><span class="tag">Biologie</span><span class="t">La météorite qui a profité aux fourmis</span>
+          Des chercheurs de Münster montrent que l’ADN des fourmis a évolué après l’impact qui a tué les dinosaures, ce qui a préparé leur règne actuel, <a href="https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/la-meteorite-qui-a-change-la-vie-des-fourmis_8293154.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Santé</span><span class="t">La mémoire des seniors décline plus lentement</span>
+          Les générations récentes arrivent au troisième âge avec une meilleure mémoire, qui se dégrade moins vite et repousse le risque de démence, <a href="https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684">selon Sciences et Avenir</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22 h20"/><path d="M4 17 l5 -5 l4 3 l8 -9"/><path d="M16 6 h5 v5"/></svg>Économie</header>
-        <article><span class="tag">Énergie</span><span class="t">L’électricité s’envole en Suède</span>
-          Dans le sud du royaume, les factures atteignent des records, entre goulots d’étranglement et production en baisse, <a href="https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Transport</span><span class="t">Vatry arrête son fret</span>
-          L’aéroport de la Marne, qui traitait 100 tonnes par semaine, tombe à zéro après la taxe sur les petits colis, <a href="https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Banques</span><span class="t">Une baisse de tarifs en trompe-l’œil</span>
+          Certaines banques réduiront leurs frais de découvert en 2027, mais cartes et tenue de compte continueront de coûter plus cher, <a href="https://www.lemonde.fr/argent/article/2026/12/07/la-baisse-en-trompe-l-il-des-tarifs-bancaires-pour-2027_6819067_1657007.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Ports</span><span class="t">La grève des remorqueurs bloque des navires</span>
+          Bruxelles demande à la France, l’Italie et l’Espagne de lever l’obligation de pavillon national pour le remorquage, et le trafic de pétroliers et porte-conteneurs en pâtit, <a href="https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html">selon Le Monde</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="7" width="12" height="12" rx="1.5"/><rect x="10.5" y="10.5" width="5" height="5"/><path d="M10 7 V3 M16 7 V3 M10 23 v-4 M16 23 v-4 M7 10 H3 M7 16 H3 M23 10 h-4 M23 16 h-4"/></svg>IA</header>
-        <article><span class="tag">Régulation</span><span class="t">Jensen Huang admet une contrebande de puces</span>
-          Devant les sénateurs américains, le patron de Nvidia reconnaît que des puces ont été détournées vers la Chine, <a href="https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Recherche</span><span class="t">Un algorithme quantique qui inquiète la cryptographie</span>
-          Anthropic a présenté fin novembre un algorithme conçu pour des ordinateurs quantiques, l’attaque restant théorique pour l’instant, <a href="https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html">d’après Le Monde</a>.</article>
-        <article><span class="tag">Entreprises</span><span class="t">L’IA s’installe dans l’industrie du médicament</span>
-          Le MIT Technology Review décrit comment les laboratoires d’IA gagnent du terrain dans la recherche pharmaceutique, <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/">selon MIT Technology Review</a>.</article>
+        <article><span class="tag">Recherche</span><span class="t">Les mathématiciens face à l’IA</span>
+          Après la résolution de l’hypothèse de Riemann par une IA, la communauté s’engage dans une course à la certification des preuves, <a href="https://www.lemonde.fr/sciences/article/2026/12/07/face-a-l-ia-en-maths-comment-les-humains-ont-tente-de-reprendre-la-main_6819073_1650684.html">explique Le Monde</a>.</article>
+        <article><span class="tag">Sécurité</span><span class="t">OpenAI et Anthropic alertent sur le chiffrement</span>
+          Les deux entreprises disent avoir repéré des failles dans des systèmes de sécurité et prévenu la NSA, <a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">alors que le bitcoin touche un plus bas de deux ans</a>, <a href="https://www.bbc.co.uk/news/articles/ckreg03197ygo">selon la BBC</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">Jensen Huang reconnaît un trafic de puces vers la Chine</span>
+          Le patron de Nvidia a été longuement interrogé par le Sénat américain sur ces ventes et sur la sécurité nationale, <a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">rapporte la BBC</a>.</article>
+        <article><span class="tag">Société</span><span class="t">Une élection annulée à cause d’un deepfake</span>
+          Le Conseil d’État a invalidé le scrutin municipal de Vars, dans les Hautes-Alpes, en raison de la manière dont la vidéo générée par IA a circulé, <a href="https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html">selon Le Monde</a>.</article>
       </div>
     </div>
   </section>
@@ -294,21 +303,21 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3 c4 3 5 8 4 13 h-8 c-1 -5 0 -10 4 -13 z"/><circle cx="13" cy="10" r="1.6"/><path d="M9 16 l-3 4 h4 M17 16 l3 4 h-4"/><path class="warm" d="M11.5 20 l1.5 3 l1.5 -3"/></svg>Espace</header>
-        <article><span class="tag">Astronomie</span><span class="t">Gaia publie sa carte à 2,8 milliards d’astres</span>
-          La mission européenne dévoile la première moitié de plus de dix ans d’observation de la Voie lactée, <a href="https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Défense</span><span class="t">Pékin aurait testé une arme antisatellite</span>
+        <article><span class="tag">Europe</span><span class="t">Des astronautes européens sans la NASA</span>
+          L’Union européenne veut voler de ses propres ailes, et les récentes décisions de la NASA accélèrent cette quête d’autonomie, <a href="https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277">selon Sciences et Avenir</a>.</article>
+        <article><span class="tag">Défense</span><span class="t">Pékin a testé une arme contre les satellites</span>
           Le Pentagone confirme un essai fin octobre avec un engin capable de frapper un satellite en orbite, <a href="https://www.franceinfo.fr/sciences/espace/des-satellites-en-orbite-cibles-par-la-chine_8312574.html">rapporte franceinfo</a>.</article>
-        <article><span class="tag">Exoplanètes</span><span class="t">Habitable Worlds Observatory en symposium à Massy</span>
-          Un consortium international autour de la Nasa prépare le futur télescope dédié à la recherche de vie extraterrestre, <a href="https://www.sciencesetavenir.fr/espace/astrophysique/habitable-worlds-observatory-deuxieme-edition-du-symposium-consacre-a-la-mission-spatiale-internationale-a-massy_196616?xtor=RSS-9">d’après Sciences et Avenir</a>.</article>
+        <article><span class="tag">Lune</span><span class="t">Blue Ghost franchit une revue clé</span>
+          L’atterrisseur privé vise le pôle sud lunaire pour un lancement en 2029, <a href="https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole">selon Space.com</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 14 l20 -6 c1 -0.3 1.6 1.2 0.6 1.7 L5 18 z"/><path d="M10 12 l-3 -6 h3 l6 4.5"/><path d="M8 16.5 l1 4 h2.5 l2 -6"/></svg>Aéronautique</header>
-        <article><span class="tag">Toulouse</span><span class="t">L’ENAC et l’ISAE-Supaero fondent un labo commun</span>
-          Le TSAAE Lab, avec 180 enseignants-chercheurs et 300 doctorants, se veut le plus grand laboratoire européen du secteur, <a href="https://www.ladepeche.fr/2026/12/01/moyens-dessais-mutualises-180-enseignants-chercheurs-300-doctorants-lenac-et-lisae-supaero-sunissent-pour-creer-le-plus-grand-laboratoire-de-recherche-13680888.php">selon La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Toulouse</span><span class="t">Le tramway de l’aéroport ouvrira le 13 mars 2027</span>
-          Tisséo reliera Toulouse-Blagnac à la ligne T1 ; les essais à blanc démarrent d’ici la fin de l’année, <a href="https://www.ladepeche.fr/2026/12/02/la-future-ligne-de-tramway-vers-laeroport-de-toulouse-blagnac-sera-mise-en-service-le-13-mars-2027-les-essais-a-blanc-doivent-demarrer-dici-a-la-fin-13683266.php">d’après La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Toulouse</span><span class="t">Transavia passe à l’A320neo sur Toulouse-Orly</span>
+          Depuis dimanche, la compagnie n’y exploite plus que des A320neo, au lieu de ses Boeing 737-800, avec plus de confort, <a href="https://www.ladepeche.fr/2026/12/06/transavia-exit-le-boeing-737-place-maintenant-a-lairbus-a320neo-sur-la-ligne-toulouse-paris-orly-13678413.php">selon La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Toulouse</span><span class="t">Le tramway de l’aéroport arrive le 13 mars</span>
+          Tisséo fixe la mise en service de la ligne vers Blagnac au 13 mars 2027, avec des essais à blanc dès la fin de l’année, <a href="https://www.ladepeche.fr/2026/12/02/la-future-ligne-de-tramway-vers-laeroport-de-toulouse-blagnac-sera-mise-en-service-le-13-mars-2027-les-essais-a-blanc-doivent-demarrer-dici-a-la-fin-13683266.php">annonce La Dépêche du Midi</a>.</article>
         <article><span class="tag">Compagnies</span><span class="t">Une dizaine de compagnies européennes en difficulté</span>
-          Norse Atlantic, airBaltic ou Volotea figurent parmi celles qui traversent de fortes turbulences depuis septembre, <a href="https://www.ladepeche.fr/2026/12/04/decryptage-depot-de-bilan-arret-des-vols-restructuration-massive-pourquoi-une-dizaine-de-compagnies-aeriennes-en-europe-sont-en-train-de-decrocher-13682839.php">selon La Dépêche du Midi</a>.</article>
+          Norse Atlantic, airBaltic ou Volotea traversent depuis septembre une zone de turbulences, <a href="https://www.ladepeche.fr/2026/12/04/decryptage-depot-de-bilan-arret-des-vols-restructuration-massive-pourquoi-une-dizaine-de-compagnies-aeriennes-en-europe-sont-en-train-de-decrocher-13682839.php">d’après La Dépêche du Midi</a>.</article>
       </div>
     </div>
   </section>
@@ -319,50 +328,68 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 h12 a3 3 0 1 0 -3 -3"/><path d="M3 14 h17 a3 3 0 1 1 -3 3"/><path class="warm" d="M3 19 h7"/></svg>Air à Toulouse</header>
         <span class="lbl">Indice européen, pic des prochaines heures</span>
-        <span class="big air">50<small> · moyen</small></span>
-        <span class="sub">Pic à 20h, dominé par les particules fines (PM2.5 à 28 µg/m³) ; le créneau le plus sain reste cette fin d’après-midi (indice 37 à 16h), <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
+        <span class="big air">48<small> · moyen</small></span>
+        <span class="sub">Pic à 10h, dominé par les particules fines (PM2,5 à 28 µg/m³) ; le créneau le plus sain, entre 14h et 18h avec un indice de 41 à 42, <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 22 c-6 -4 -9 -8 -9 -12 a4.5 4.5 0 0 1 9 -1.5 a4.5 4.5 0 0 1 9 1.5 c0 4 -3 8 -9 12 z"/><path class="warm" d="M7 13 h3 l1.5 -3 l2 5 l1.5 -2 h4"/></svg>Santé</header>
-        <article><span class="tag">Épidémie</span><span class="t">Le VRS fait revenir le masque à l’hôpital</span>
-          Responsable de la bronchiolite chez les nourrissons, le virus pousse des hôpitaux parisiens et normands à rétablir le masque, <a href="https://www.franceinfo.fr/sante/qu-est-ce-que-le-virus-respiratoire-syncytial-cette-maladie-tres-contagieuse-qui-fait-revenir-le-masque-dans-les-hopitaux-parisiens-et-normands_8313942.html">selon franceinfo</a>.</article>
-        <article><span class="tag">Grippe</span><span class="t">Deux régions en épidémie, huit en pré-épidémie</span>
-          La carte de l’Hexagone montre une progression de la grippe en ce début décembre, <a href="https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html">d’après franceinfo</a>.</article>
-        <article><span class="tag">Infectiologie</span><span class="t">Le virus du Nil gagne toute la France</span>
-          237 cas en 2026, près de quatre fois plus qu’en 2025, avec une présence dans toutes les régions, <a href="https://www.sciencesetavenir.fr/sante/virus-du-nil-occidental-une-annee-2026-largement-record-en-france_196656?xtor=RSS-16">rapporte Sciences et Avenir</a>.</article>
+        <article><span class="tag">Chirurgie</span><span class="t">Un implant cochléaire totalement invisible</span>
+          Posé sous la peau, il stimule le nerf auditif au lieu d’amplifier les sons ; c’est une première en France contre la surdité, <a href="https://www.franceinfo.fr/sante/un-implant-cochleaire-totalement-invisible-une-premiere-en-france-contre-la-surdite_8243887.html">selon franceinfo</a>.</article>
+        <article><span class="tag">Épidémie</span><span class="t">Trois cas de diphtérie dans le Nord</span>
+          Ils touchent une même famille au CHU de Lille, et un dépistage a été lancé dans l’école d’un des enfants, <a href="https://www.franceinfo.fr/sante/trois-cas-de-diphterie-diagnostiques-dans-le-nord_8317152.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Épidémie</span><span class="t">Ebola : la violence en RDC freine la riposte</span>
+          L’OMS juge presque impossible de contenir le virus Bundibugyo si les violences ne cessent pas immédiatement, <a href="https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html">selon franceinfo</a>.</article>
       </div>
     </div>
   </section>
 
   <section>
     <h2>Culture</h2>
-    <div class="themes culture three">
-      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« Fatherland » de Pawel Pawlikowski</span>
-        Le film suit le retour ambigu et douloureux de Thomas Mann dans l’Allemagne d’après-guerre, <a href="https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html">selon Le Monde</a>.</article></div>
-      <div class="theme"><article><span class="tag">Livres</span><span class="t">Robert Bober revient au trio amoureux</span>
-        « Le soleil descendra derrière la montagne » met en scène deux frères nés de pères différents, <a href="https://www.lemonde.fr/livres/article/2026/12/04/dans-son-nouveau-roman-variation-sur-le-trio-amoureux-robert-bober-mele-a-loisir-sa-propre-vie-a-la-fiction_6818190_3260.html">d’après Le Monde</a>.</article></div>
-      <div class="theme"><article><span class="tag">Musique</span><span class="t">Laylow revient après cinq ans</span>
-        Son troisième album, « Intense », a été enregistré autour du monde, avec FKA twigs et Beenie Man, <a href="https://www.lemonde.fr/culture/article/2026/12/03/le-rappeur-laylow-revient-apres-cinq-ans-d-absence-avec-un-troisieme-album-enregistre-autour-du-monde_6817921_3246.html">selon Le Monde</a>.</article></div>
+    <div class="themes culture">
+      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« Barça Zou », un teen movie sur le skate</span>
+        Premier long-métrage de Paul Nouhet, il raconte l’été d’une bande de copains, <a href="https://www.franceinfo.fr/culture/cinema/barca-zou-un-teen-movie-doux-amer-ode-a-l-amitie-et-au-skate_8311281.html">selon franceinfo</a>.</article></div>
+      <div class="theme"><article><span class="tag">Expo à Toulouse</span><span class="t">Joan Miró, « Protestation »</span>
+        Aux Abattoirs jusqu’au 7 mars 2027, <a href="https://www.lesabattoirs.org/Expositions/joan-miro/">selon le site du musée</a>.</article></div>
+      <div class="theme"><article><span class="tag">Livres</span><span class="t">« La Part remémorée », de Rodrigo Fresán</span>
+        Un roman monumental qui explore mémoire et création et rend hommage à Nabokov, <a href="https://www.lemonde.fr/livres/article/2026/12/07/dans-le-monumental-la-part-rememoree-rodrigo-fresan-explore-la-memoire-et-la-creation-dans-un-flux-de-conscience-torrentiel_6819076_3260.html">selon Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Musique</span><span class="t">La Rumeur avec Chilly Gonzales</span>
+        L’album « Vous allez adorer » croise le rap politique du groupe et le piano du Canadien, <a href="https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html">d’après Le Monde</a>.</article></div>
     </div>
   </section>
 
   <section>
+    <h2>Carburant à Toulouse</h2>
+    <div class="fuel">
+      <div class="fuel-avg">
+        <span class="lbl">SP95-E10 · prix moyen</span>
+        <span class="big">1,927<small> €/L</small></span>
+        <span class="sub">24 stations relevées · de 1,862 à 1,999 €</span>
+      </div>
+      <ol class="fuel-top">
+        <li><b>1,862 €</b>222 route de Saint-Simon</li>
+        <li><b>1,863 €</b>353 avenue des États-Unis</li>
+        <li><b>1,880 €</b>168 avenue des États-Unis</li>
+      </ol>
+    </div>
+    <p class="src">Dernière mise à jour à 6h28, <a href="https://www.prix-carburants.gouv.fr/">selon prix-carburants.gouv.fr</a>.</p>
+  </section>
+  <section>
     <h2>Marchés</h2>
     <div class="quotes">
-      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 384,66</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,23 %</span></div>
-      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 307,51</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−1,33 %</span></div>
-      <div class="q"><span class="lbl">Nasdaq</span><span class="big">24 142,58</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−2,54 %</span></div>
+      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 347,40</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,22 %</span></div>
+      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 297,07</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−1,47 %</span></div>
+      <div class="q"><span class="lbl">Nasdaq</span><span class="big">24 186,78</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−2,37 %</span></div>
       <div class="q"><span class="lbl">Euro / dollar</span><span class="big">1,08</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,10 %</span></div>
-      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">87,48<small> $</small></span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−5,87 %</span></div>
-      <div class="q"><span class="lbl">Bitcoin</span><span class="big">50 843,73<small> $</small></span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−3,63 %</span></div>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,18 %</span></div>
+      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">93,02<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+1,52 %</span></div>
+      <div class="q"><span class="lbl">Bitcoin</span><span class="big">48 049,20<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+11,69 %</span></div>
     </div>
-    <p class="src">Cours de 16h19 à 16h34 ce vendredi, variations par rapport à la clôture précédente (<a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>). Le bitcoin recule après un avertissement de géants de la tech sur la menace quantique pesant sur les cryptomonnaies (<a href="https://www.sciencesetavenir.fr/high-tech/l-alerte-sur-le-chiffrement-quantique-fait-trembler-le-marche-des-cryptomonnaies_196677?xtor=RSS-12">Sciences et Avenir</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>).</p>
+    <p class="src">Clôtures du vendredi 4 décembre pour les trois indices, cours de 7h30 environ pour l’euro, le Brent et le bitcoin. Wall Street a reculé sous le poids des inquiétudes sur l’IA et de la chute de Nvidia (<a href="https://www.bbc.co.uk/news/articles/cqgm340l8x41o">BBC</a>), et le bitcoin est tombé à un plus bas de deux ans (<a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a>). Cotations : <a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>.</p>
   </section>
 </div></div>
 
