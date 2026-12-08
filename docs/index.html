@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brief de l’après-midi</title>
+<title>Brief du matin</title>
 <base target="_blank">
 <link rel="manifest" href="/brief-toulouse/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/brief-toulouse/icon-180.png">
@@ -119,7 +119,7 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
 
 .big.air { font-size: 40px; }
 .big.air small { font-size: 16px; color: var(--ink-soft); font-family: var(--sans); font-weight: 500; }
-.themes.culture { grid-template-columns: repeat(3, 1fr); }
+.themes.culture { grid-template-columns: repeat(4, 1fr); }
 .themes.culture .theme { padding: 0 18px; }
 .themes.culture .theme:first-child { padding-left: 0; }
 .themes.culture .theme:last-child { padding-right: 0; }
@@ -175,6 +175,13 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
   <symbol id="i-down" viewBox="0 0 10 10"><path d="M5 9 L9.5 1 H0.5 Z"/></symbol>
 </svg>
 
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-up" viewBox="0 0 10 10"><path d="M5 1 L9.5 9 H0.5 Z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 10 10"><path d="M5 9 L9.5 1 H0.5 Z"/></symbol>
+</svg>
+
 <div class="band top"><div class="inner">
   <!-- Logo du Brief : à garder tel quel sur chaque brief -->
   <div class="brand" aria-label="Brief">
@@ -187,21 +194,22 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     </svg>
     <b>Brief</b>
   </div>
-  <p class="daydate">Lundi · 7 décembre 2026</p>
-  <h1>Une fin de journée sans rendez-vous, et un air qui se charge un peu plus au fil de la nuit.</h1>
+  <p class="daydate">Mardi · 8 décembre 2026</p>
+  <h1>Un mardi sans rendez-vous, frais et sec sous un ciel couvert.</h1>
 
-  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La fin de journée dessinée comme une eau calme : un trait d’air léger l’après-midi, la soirée plus dense, une lune en fin de nuit.">
-    <path class="thin" d="M84 52 h78 M104 64 h92 M70 76 h60"/>
-    <path class="thin" d="M388 62 h74 M404 74 h62 M380 86 h46"/>
-    <path class="sun" d="M700 36 a22 22 0 1 0 22 28 a17 17 0 1 1 -22 -28 z"/>
-    <path class="thin" d="M640 90 h46 M748 78 h52"/>
+  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La journée dessinée comme une eau calme : bruine légère le matin, voile de nuages l’après-midi, lune le soir.">
+    <path class="thin" d="M90 50 h70 M105 62 h80 M80 74 h50"/>
+    <path class="thin" d="M110 82 v8 M130 82 v8 M150 82 v8"/>
+    <path class="thin" d="M380 56 h90 M395 68 h100 M370 80 h60"/>
+    <path class="sun" d="M690 40 a22 22 0 1 0 22 28 a17 17 0 1 1 -22 -28 z"/>
+    <path class="thin" d="M650 90 h50"/>
     <path class="stroke" d="M0 128 C 50 125, 90 131, 140 128 S 230 125, 280 128 S 370 131, 420 127 S 510 125, 560 128 S 650 131, 700 128 S 790 125, 840 128"/>
   </svg>
 
   <div class="acts">
-    <div class="act"><b>16h30 – 18h</b><p>L’air est encore correct, indice 38 à 16h puis 42 à 18h, avec l’ozone en tête.</p></div>
-    <div class="act"><b>18h – 21h</b><p>L’indice grimpe de 42 à 44 : les particules fines prennent la place de l’ozone.</p></div>
-    <div class="act"><b>21h et après</b><p>Un palier à 48 dans la nuit, puis 49 mardi vers 8h, entre particules fines et dioxyde d’azote.</p></div>
+    <div class="act"><b>7h – 12h</b><p>3 à 4 °C, avec de la bruine très faible jusqu’à 10h, puis un ciel couvert.</p></div>
+    <div class="act"><b>12h – 18h</b><p>4 à 6 °C sous les nuages, vent d’ouest autour de 8 km/h, rafales à 19 km/h.</p></div>
+    <div class="act"><b>18h et après</b><p>Le soleil s’est couché à 17h17 ; on passe de 5 °C à 3 °C vers minuit.</p></div>
   </div>
 </div></div>
 
@@ -209,31 +217,54 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
   <p class="calm">Rien à signaler : aucun calendrier ni messagerie n’alimente ce brief.</p>
 
   <section>
+    <h2>Météo à Toulouse</h2>
+    <div class="wx">
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 17 h16 M8 21 h10"/><path d="M7 13 a6 6 0 0 1 12 0"/></svg>
+        <span class="lbl">Matin</span>
+        <span class="big">3–4<small>°C</small></span>
+        <span class="sub">Bruine très faible jusqu’à 10h, 0 à 3 % de pluie</span>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 17 h16 M8 21 h10"/><path d="M7 13 a6 6 0 0 1 12 0"/></svg>
+        <span class="lbl">Après-midi</span>
+        <span class="big">4–6<small>°C</small></span>
+        <span class="sub">Ciel couvert, pas de pluie, rafales à 19 km/h</span>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 10 h14 a3 3 0 1 0 -3 -3"/><path d="M3 15 h18 a3 3 0 1 1 -3 3"/><path d="M3 20 h8"/></svg>
+        <span class="lbl">Soir</span>
+        <span class="big">5–3<small>°C</small></span>
+        <span class="sub">Sec, vent d’ouest de 7 à 9 km/h</span>
+      </div>
+    </div>
+    <p>Pas de pluie dans la prévision du jour, <a href="https://open-meteo.com/">selon Open-Meteo</a> ; demain, 1 à 6 °C et toujours sec. Aucune vigilance Météo-France n’a été relevée.</p>
+  </section>
+
+  <section>
     <h2>Actualités du jour</h2>
     <div class="une">
       <span class="tag">À la une · France</span>
-      <span class="t">Lecornu répond aux lycéens : 30 000 places en plus à l’université dès l’an prochain</span>
-      <p>Après près de trois mois de mobilisation lycéenne et étudiante, le Premier ministre annonce aussi 100 000 boursiers supplémentaires, <a href="https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html">selon franceinfo</a>.</p>
+      <span class="t">Lecornu prêt à enchaîner les 49.3</span>
+      <p>À l’Assemblée, la Sécurité sociale revient en seconde lecture, et le Premier ministre prépare le terrain à un recours répété à l’article 49.3, avec le soutien tacite du RN, <a href="https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html">selon Le Monde</a>.</p>
     </div>
     <ol class="news">
-      <li><div><span class="tag">France</span><span class="t">Bolloré giflé à l’ouverture de son procès</span>
-        Le milliardaire est jugé à Paris pour corruption présumée au Togo ; l’auteur du geste a été interpellé, <a href="https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Eisenkot annonce un gouvernement en Israël</span>
-        L’ancien chef d’état-major dit pouvoir succéder à Nétanyahou ; la Knesset ne votera pas avant jeudi, <a href="https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire">selon RFI</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">L’Iran se dit prêt à une nouvelle offensive américaine</span>
-        Au Forum de Doha, le chef de la diplomatie iranienne plaide aussi pour une solution négociée, <a href="https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html">d’après Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Six nouveaux vitraux à Notre-Dame</span>
-        Emmanuel Macron les a dévoilés ce lundi ; des associations de défense du patrimoine les contestent, <a href="https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">50 milliards pour s’adapter à un climat à +4 °C</span>
-        Le plan prévoit notamment des travaux dans les écoles, pour « mieux protéger les Français dès l’été prochain », <a href="https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html">rapporte franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">En Espagne, une coalition avec Vox se dessine</span>
-        Alberto Núñez Feijóo privilégie une alliance « stable » et repousse tout vote d’investiture après l’Épiphanie, <a href="https://www.rfi.fr/fr/europe/20261207-espagne-santiago-abascal-le-tribun-de-vox-devenu-indispensable-%C3%A0-la-droite">selon RFI</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">De nouveaux missiles Storm Shadow pour l’Ukraine</span>
-        Le Royaume-Uni annonce une livraison supplémentaire, alors que Zelensky juge l’armée russe plus faible que jamais depuis des années, <a href="https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html">d’après Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">MH370 : les recherches reprennent</span>
-        La Malaisie promet 70 millions de dollars à l’entreprise qui retrouvera l’épave, douze ans après la disparition, <a href="https://www.franceinfo.fr/monde/asie/boeing-disparu/disparition-du-vol-mh370-pourquoi-les-recherches-reprennent-pour-retrouver-l-avion-disparu-il-y-a-12-ans_8318325.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">SpaceX et Tesla renoncent à fusionner</span>
-        Les deux groupes d’Elon Musk ont mis fin à leurs discussions, précise l’autorité américaine des marchés, <a href="https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Trump brandit un retrait de troupes d’Europe</span>
+        En cas de paralysie budgétaire aux États-Unis, il menace de déplacer des troupes d’Europe, Ukraine et Otan comprises, et le Pentagone envisage de suspendre l’aide à Kiev, <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-menace-de-retirer-des-troupes-d-europe-en-cas-de-paralysie-budgetaire_8319354.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Lycéens : 60 000 places en plus dans le supérieur</span>
+        Le gouvernement ajoute 100 000 boursiers, mais des étudiants jugent ces annonces insuffisantes à Nanterre, <a href="https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers">rapporte RFI</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Syrie : deux ans après la chute d’Assad</span>
+        Les premiers procès de l’ancien régime ont commencé, mais reconstruction et justice restent des chantiers immenses, <a href="https://www.rfi.fr/fr/moyen-orient/20261208-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-les-attentes-de-justice-et-de-reconstruction-restent-immenses">explique RFI</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Bruxelles prêt à valider l’aide d’État aux EPR2</span>
+        Environ 70 milliards d’euros pour six réacteurs : jamais la Commission n’avait autorisé un tel montant pour une entreprise, <a href="https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Procès Bolloré : un premier jour agité</span>
+        Le milliardaire a été giflé à son arrivée et la défense plaide la nullité de la procédure ; l’audience court jusqu’au 17 décembre, <a href="https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure">d’après RFI</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Ebola en RDC : l’OMS parle d’épidémie hors de contrôle</span>
+        La guerre dans l’est du pays freine la riposte, et l’ONU compte un mort toutes les 30 minutes, <a href="https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/l-epidemie-d-ebola-est-hors-de-tout-controle-en-republique-democratique-du-congo-a-cause-de-la-guerre-alerte-l-organisation-mondiale-de-la-sante_8296929.html">relaie franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Les moins de 16 ans privés de réseaux sociaux au Royaume-Uni</span>
+        L’interdiction s’appliquera dès le 26 mai 2027 aux services à fil infini ou aux fonctions jugées persuasives, <a href="https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027">selon France 24</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Allemagne : l’extrême droite aux portes du pouvoir en Saxe-Anhalt</span>
+        Le parlement régional élit son chef de gouvernement ce mardi, et l’AfD défie le cordon sanitaire, <a href="https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional">d’après RFI</a>.</div></li>
     </ol>
   </section>
 
@@ -242,17 +273,19 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="scores">
       <div class="score">
         <span class="team r">France</span>
-        <span class="sc big">30 <span class="lose">– 17</span></span>
-        <span class="team l">Pologne</span>
-        <p class="score-note">Handball, Euro féminin : les Bleues ont bien lancé leur compétition samedi, <a href="https://www.franceinfo.fr/sports/handball/championnat-d-europe/les-handballeuses-bleues-a-l-euro-avec-un-calendrier-de-l-avent-en-forme-de-motivation_8317938.html">selon franceinfo</a>.</p>
+        <span class="sc big">38 <span class="lose">– 18</span></span>
+        <span class="team l">Îles Féroé</span>
+        <p class="score-note">Handball, Euro 2026 : les Bleues se qualifient pour le tour principal et affrontent l’Ukraine mercredi, <a href="https://www.franceinfo.fr/sports/bien-superieures-aux-iles-feroe-les-bleues-se-sont-qualifiees-pour-le-tour-principal-de-l-euro-2026-de-handball_8318991.html">selon franceinfo</a>.</p>
       </div>
       <div class="score">
-        <div class="podium"><span><b>1</b>Léon Marchand</span></div>
-        <p class="score-note">Nouveau titre et nouveau record du monde sur 400 m 4 nages aux Mondiaux en petit bassin de Pékin, <a href="https://www.franceinfo.fr/sports/natation/leon-marchand/l-insatiable-leon-marchand-titre-sur-400-m-4-nages-avec-un-nouveau-record-du-monde-a-la-cle_8317908.html">rapporte franceinfo</a>.</p>
+        <span class="team r">Aston Villa</span>
+        <span class="sc big">ce mardi</span>
+        <span class="team l">PSG</span>
+        <p class="score-note">Ligue des champions, 6e journée : le PSG se déplace à Aston Villa, déjà battu 2-1 en Supercoupe d’Europe en août, <a href="https://www.france24.com/fr/%C3%A9missions/sports/20261208-ligue-des-champions-psg-paris-saint-germain-retrouve-aston-villa-ibrahim-mbaye">rapporte France 24</a>.</p>
       </div>
       <div class="score">
-        <div class="mini"><span><b>Ligue 1</b> · droits TV</span><span>Disney+ et beIN Sports surenchérissent</span></div>
-        <p class="score-note">Les deux plateformes ont relevé leurs offres auprès de la LFP ce lundi midi, <a href="https://www.lequipe.fr/Medias/Actualites/Disney-a-aussi-rehausse-son-offre-et-presente-un-plan-pour-elargir-le-public-de-la-ligue-1/1749089#at_medium=RSS_feeds">d’après L’Équipe</a>.</p>
+        <div class="mini"><span><b>Toronto 117</b> – 111 Charlotte</span><span>Scottie Barnes : 54 points</span></div>
+        <p class="score-note">NBA : Barnes signe le meilleur total de la saison, d’une unité devant Luka Doncic, <a href="https://www.lequipe.fr/Basket/Actualites/Scottie-barnes-toronto-bat-le-record-de-la-saison-en-nba-avec-54-points-contre-charlotte/1749242">d’après L’Équipe</a>.</p>
       </div>
     </div>
   </section>
@@ -262,32 +295,32 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="2"/><ellipse cx="13" cy="13" rx="10" ry="4"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(60 13 13)"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(120 13 13)"/></svg>Sciences</header>
-        <article><span class="tag">Climat</span><span class="t">Le Giec a un budget, pas de calendrier</span>
-          Les pays de l’ONU ont fini par financer ses travaux, mais ne s’accordent toujours pas sur la date des prochains rapports, <a href="https://www.sciencesetavenir.fr/nature-environnement/rapports-du-giec-un-accord-financier-arrache-mais-toujours-pas-de-calendrier-de-publication_196690?xtor=RSS-15">selon Sciences et Avenir</a>.</article>
-        <article><span class="tag">Archéologie</span><span class="t">Yotzin, l’un des plus anciens Américains</span>
-          Ce chasseur-cueilleur de 13 000 ans, trouvé près de Mexico, pourrait éclairer le peuplement du continent, <a href="https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4">d’après Sciences et Avenir</a>.</article>
+        <article><span class="tag">Archéologie</span><span class="t">Des wallabies à bord il y a 42 000 ans</span>
+          Des groupes humains ont transporté ces petits kangourous sur plus de 100 km entre la Papouasie-Nouvelle-Guinée et l’Indonésie, ce qui repousse de 20 000 ans la plus ancienne translocation animale connue, <a href="https://www.lefigaro.fr/sciences/il-y-a-42-000-ans-des-groupes-humains-ont-traverse-les-mers-accompagnes-de-leurs-petits-kangourous-20261207">selon Le Figaro</a>.</article>
+        <article><span class="tag">Climat</span><span class="t">El Niño atteint son pic</span>
+          L’anomalie atteint +3,8 °C dans le Pacifique ; elle explique pluies diluviennes en Équateur et records de chaleur en Australie, <a href="https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261207-le-pic-d-el-ni%C3%B1o-est-atteint-quelles-cons%C3%A9quences-pour-le-climat">rapporte France 24</a>.</article>
         <article><span class="tag">Biologie</span><span class="t">La météorite des dinosaures a changé les fourmis</span>
-          Des chercheurs allemands y voient l’origine d’une évolution de leur ADN, notamment de leur odorat, <a href="https://www.franceinfo.fr/environnement/biodiversite/animaux/la-meteorite-qui-a-mis-fin-aux-dinosaures-a-t-elle-booste-les-fourmis_8314449.html">rapporte franceinfo</a>.</article>
-        <article><span class="tag">Mathématiques</span><span class="t">Course à la certification des preuves</span>
-          Après la résolution annoncée de l’hypothèse de Riemann par une IA, les mathématiciens cherchent à vérifier les démonstrations, <a href="https://www.lemonde.fr/sciences/article/2026/12/07/face-a-l-ia-en-maths-comment-les-humains-ont-tente-de-reprendre-la-main_6819073_1650684.html">selon Le Monde</a>.</article>
+          Des chercheurs allemands ont vu l’ADN des fourmis évoluer après l’impact, avec un odorat renforcé ; ce super-pouvoir leur permet de communiquer, <a href="https://www.franceinfo.fr/environnement/biodiversite/animaux/la-meteorite-qui-a-mis-fin-aux-dinosaures-a-t-elle-booste-les-fourmis_8314449.html">d’après franceinfo</a>.</article>
+        <article><span class="tag">Chimie</span><span class="t">Le phosphore des astéroïdes éclaire les origines de la vie</span>
+          Une équipe japonaise a analysé des échantillons de Ryugu et Bennu ; le travail ouvre des pistes sur l’arrivée de cet atome essentiel sur Terre, <a href="https://www.lefigaro.fr/sciences/comment-l-etude-d-echantillons-d-asteroides-ouvre-des-pistes-nouvelles-sur-les-origines-de-la-vie-20261202">selon Le Figaro</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22 h20"/><path d="M4 17 l5 -5 l4 3 l8 -9"/><path d="M16 6 h5 v5"/></svg>Économie</header>
-        <article><span class="tag">Industrie</span><span class="t">Mercedes : plus d’heures contre des usines sauvées</span>
-          IG Metall accepte 2,5 heures de plus par semaine sans hausse de salaire ; aucun site ne fermera avant 2032, <a href="https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Europe</span><span class="t">Bruxelles assouplit les règles sur les fusions</span>
-          La nouvelle doctrine vise à faire émerger des « champions mondiaux » et s’appliquera dès le 1er janvier 2027, <a href="https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Banque centrale</span><span class="t">La BCE n’interviendrait pas sans plan budgétaire français</span>
+          Son chef économiste juge une intervention injustifiée sans plan solide et confirme qu’une hausse des taux est presque certaine le 17 décembre, <a href="https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html">dans un entretien au Monde</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">Tesla et SpaceX renoncent à fusionner</span>
+          Faute d’accord sur leur valorisation, les deux groupes d’Elon Musk abandonnent un rapprochement qui aurait pesé 3 400 milliards de dollars, <a href="https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html">selon Le Monde</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="7" width="12" height="12" rx="1.5"/><rect x="10.5" y="10.5" width="5" height="5"/><path d="M10 7 V3 M16 7 V3 M10 23 v-4 M16 23 v-4 M7 10 H3 M7 16 H3 M23 10 h-4 M23 16 h-4"/></svg>IA</header>
-        <article><span class="tag">Société</span><span class="t">« Un point d’arrêt » pour l’IA, selon OpenAI</span>
-          Son scientifique en chef redoute une course aux armements et plaide pour fixer une limite, <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">rapporte MIT Technology Review</a>.</article>
-        <article><span class="tag">Recherche</span><span class="t">Un algorithme d’Anthropic face à la cryptographie</span>
-          Il s’attaque à un problème au cœur des protocoles de sécurité, mais seulement en théorie pour l’instant, <a href="https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Entreprises</span><span class="t">Nvidia reconnaît des faiblesses de contrôle</span>
-          Jensen Huang sera de nouveau entendu à huis clos le 10 décembre par des parlementaires américains, <a href="https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html">d’après Le Monde</a>.</article>
-        <article><span class="tag">Régulation</span><span class="t">Une élection annulée à cause d’un deepfake</span>
-          Le Conseil d’État a jugé qu’une vidéo générée par IA avait fait basculer le scrutin municipal de Vars, <a href="https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Régulation</span><span class="t">La Californie veut brider l’auto-amélioration des IA</span>
+          Un texte plafonnerait la puissance de calcul des IA qui conçoivent leurs successeurs, et se heurte à la Maison Blanche, <a href="https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Recherche</span><span class="t">Des failles de chiffrement signalées à la NSA</span>
+          OpenAI et Anthropic disent que leurs modèles ont repéré des faiblesses dans des systèmes de sécurité, ce qui a déclenché un avertissement américain sur le chiffrement, <a href="https://www.bbc.co.uk/news/articles/ckreg03197ygo">rapporte la BBC</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">Nvidia reconnaît des faiblesses de contrôle interne</span>
+          L’affaire Jensen Huang retarde le dépôt financier du groupe et son action recule encore, <a href="https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo">d’après la BBC</a>.</article>
+        <article><span class="tag">Société</span><span class="t">Les contenus pédocriminels générés par IA explosent</span>
+          Un rapport de la Fondation pour l’enfance décrit un passage du mode artisanal au mode industriel, <a href="https://www.franceinfo.fr/societe/pedocriminalite/info-franceinfo-la-fondation-pour-l-enfance-alerte-sur-l-explosion-des-contenus-pedocriminels-generes-par-ia_8318883.html">selon franceinfo</a>.</article>
       </div>
     </div>
   </section>
@@ -297,21 +330,21 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3 c4 3 5 8 4 13 h-8 c-1 -5 0 -10 4 -13 z"/><circle cx="13" cy="10" r="1.6"/><path d="M9 16 l-3 4 h4 M17 16 l3 4 h-4"/><path class="warm" d="M11.5 20 l1.5 3 l1.5 -3"/></svg>Espace</header>
-        <article><span class="tag">Astronomie</span><span class="t">Premières images du télescope Roman</span>
-          La NASA les dévoile aujourd’hui ; elles ouvrent l’exploitation scientifique du nouvel observatoire, <a href="https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live">selon Space.com</a>.</article>
-        <article><span class="tag">Satellites</span><span class="t">Un million de satellites SpaceX contestés</span>
-          Des opposants cherchent à faire annuler la licence accordée par la FCC, en invoquant pollution et risques de collision, <a href="https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites">rapporte Space.com</a>.</article>
-        <article><span class="tag">Lanceurs</span><span class="t">MaiaSpace vise ses premiers tests en 2027</span>
-          La fusée française doit emporter de petits satellites en orbite basse, un marché que SpaceX domine, <a href="https://www.franceinfo.fr/sciences/espace/espace-ces-francais-qui-veulent-concurrencer-spacex_8310771.html">d’après franceinfo</a>.</article>
+        <article><span class="tag">Astronomie</span><span class="t">Roman dévoile ses premières images</span>
+          Sept vues de la nébuleuse d’Orion, du cœur de la Voie lactée ou de l’amas Abell 3128 montrent la puissance du télescope, qui doit cartographier le cosmos, <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">annonce la NASA</a>.</article>
+        <article><span class="tag">Exploration</span><span class="t">Tianwen-2 prélève un morceau de Kamo’oalewa</span>
+          La Chine devient la troisième nation à rapporter des échantillons d’astéroïde, ici d’un quasi-satellite de la Terre, <a href="https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video">rapporte Space.com</a>.</article>
+        <article><span class="tag">Lanceurs</span><span class="t">ArianeGroup agrandit son usine toulousaine</span>
+          Le site produit le perchlorate d’ammonium, composant clé du carburant d’Ariane 6 ; le permis est obtenu et les travaux doivent suivre, <a href="https://www.ladepeche.fr/2026/12/08/decryptage-ariane-6-pourquoi-lusine-arianegroup-de-toulouse-qui-produit-le-carburant-des-fusees-va-t-elle-sagrandir-13686752.php">selon La Dépêche du Midi</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 14 l20 -6 c1 -0.3 1.6 1.2 0.6 1.7 L5 18 z"/><path d="M10 12 l-3 -6 h3 l6 4.5"/><path d="M8 16.5 l1 4 h2.5 l2 -6"/></svg>Aéronautique</header>
-        <article><span class="tag">Toulouse</span><span class="t">Transavia passe à l’A320neo sur Toulouse–Orly</span>
-          Depuis dimanche, la compagnie n’exploite plus que ces appareils sur la ligne, à la place de ses Boeing 737-800, <a href="https://www.ladepeche.fr/2026/12/06/transavia-exit-le-boeing-737-place-maintenant-a-lairbus-a320neo-sur-la-ligne-toulouse-paris-orly-13678413.php">selon La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Compagnies</span><span class="t">Une dizaine de compagnies européennes en difficulté</span>
-          Norse Atlantic, airBaltic et Volotea figurent parmi celles qui traversent des turbulences depuis septembre, <a href="https://www.ladepeche.fr/2026/12/04/decryptage-depot-de-bilan-arret-des-vols-restructuration-massive-pourquoi-une-dizaine-de-compagnies-aeriennes-en-europe-sont-en-train-de-decrocher-13682839.php">d’après La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Sécurité</span><span class="t">Crash en Ariège : le rapport du BEA</span>
-          Un an après, les enquêteurs pointent des manœuvres risquées du pilote pour procurer des sensations à ses passagers, <a href="https://www.ladepeche.fr/2026/12/04/crash-davion-en-ariege-les-manoeuvres-risquees-du-pilote-pour-procurer-des-sensations-a-ses-passagers-ont-conduit-au-dramatique-accident-selon-les-13686666.php">selon La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Airbus</span><span class="t">Plus de 160 livraisons à sortir en décembre</span>
+          Avec 709 avions livrés en onze mois, le constructeur doit tenir 870 sur l’année, un rythme encore jamais vu, <a href="https://www.ladepeche.fr/2026/12/07/airbus-au-pied-du-mur-lavionneur-va-devoir-livrer-plus-de-160-avions-en-decembre-pour-atteindre-son-objectif-annuel-du-jamais-vu-13690445.php">d’après La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Compagnies</span><span class="t">Transavia passe à l’A320neo sur Toulouse–Orly</span>
+          Depuis dimanche, la ligne n’est plus opérée qu’en A320neo, au lieu des Boeing 737-800, <a href="https://www.ladepeche.fr/2026/12/06/transavia-exit-le-boeing-737-place-maintenant-a-lairbus-a320neo-sur-la-ligne-toulouse-paris-orly-13678413.php">selon La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Secteur</span><span class="t">Une dizaine de compagnies européennes en difficulté</span>
+          Norse Atlantic, airBaltic ou Volotea figurent parmi celles qui traversent des turbulences depuis septembre, <a href="https://www.ladepeche.fr/2026/12/04/decryptage-depot-de-bilan-arret-des-vols-restructuration-massive-pourquoi-une-dizaine-de-compagnies-aeriennes-en-europe-sont-en-train-de-decrocher-13682839.php">d’après La Dépêche du Midi</a>.</article>
       </div>
     </div>
   </section>
@@ -321,68 +354,51 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 h12 a3 3 0 1 0 -3 -3"/><path d="M3 14 h17 a3 3 0 1 1 -3 3"/><path class="warm" d="M3 19 h7"/></svg>Air à Toulouse</header>
-        <span class="lbl">Indice européen, pic des prochaines heures</span>
+        <span class="lbl">Indice européen, pic de la journée</span>
         <span class="big air">49<small> · moyen</small></span>
-        <span class="sub">Pic mardi vers 8h, avec les particules fines (PM2,5 à 30 µg/m³) et le dioxyde d’azote (41 µg/m³) en tête ; le moment le plus sain pour sortir est cet après-midi, avant 18h, indice 38, <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
+        <span class="sub">Pic à 8h et 10h, porté par les particules fines (PM2.5) et le dioxyde d’azote ; le créneau le plus sain court de 14h à 16h, autour de 37, <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 22 c-6 -4 -9 -8 -9 -12 a4.5 4.5 0 0 1 9 -1.5 a4.5 4.5 0 0 1 9 1.5 c0 4 -3 8 -9 12 z"/><path class="warm" d="M7 13 h3 l1.5 -3 l2 5 l1.5 -2 h4"/></svg>Santé</header>
-        <article><span class="tag">Épidémie</span><span class="t">Bronchiolite : le masque de retour dans les hôpitaux parisiens</span>
-          Le VRS a fait basculer l’Île-de-France en phase épidémique, et l’AP-HP généralise de nouveau le port du masque, <a href="https://sante.lefigaro.fr/social/sante-publique/ile-de-france-le-masque-de-nouveau-obligatoire-dans-les-hopitaux-de-l-ap-hp-20261203">selon Le Figaro</a>.</article>
-        <article><span class="tag">Ebola</span><span class="t">Le Nigeria se déclare exempt d’Ebola</span>
-          Quarante-deux jours sans nouveau cas ; en RDC, l’OMS juge l’épidémie impossible à contenir face aux violences, <a href="https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html">d’après Le Monde</a>.</article>
-        <article><span class="tag">Audition</span><span class="t">Un implant cochléaire invisible, une première en France</span>
-          Posé sous la peau, il stimule le nerf auditif au lieu de seulement amplifier les sons, <a href="https://www.franceinfo.fr/sante/un-implant-cochleaire-totalement-invisible-une-premiere-en-france-contre-la-surdite_8243887.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Épidémie</span><span class="t">Mpox à Mayotte : 76 cas</span>
+          L’ARS relève une circulation locale du virus depuis le début de l’année, avec vingt hospitalisations, <a href="https://www.lemonde.fr/societe/article/2026/12/07/mayotte-la-variole-b-ou-mpox-gagne-du-terrain-alertent-les-autorites-sanitaires_6819135_3224.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Bronchiolite</span><span class="t">Le masque redevient obligatoire dans les hôpitaux de l’AP-HP</span>
+          Le VRS a fait basculer l’Île-de-France en phase épidémique, <a href="https://sante.lefigaro.fr/social/sante-publique/ile-de-france-le-masque-de-nouveau-obligatoire-dans-les-hopitaux-de-l-ap-hp-20261203">d’après Le Figaro</a>.</article>
+        <article><span class="tag">Cerveau</span><span class="t">La mémoire des seniors s’améliore de génération en génération</span>
+          Les personnes âgées d’aujourd’hui ont de meilleures capacités cognitives que celles du même âge il y a vingt ans, <a href="https://sante.lefigaro.fr/medecine/la-memoire-des-seniors-s-ameliore-de-generation-en-generation-20261206">selon Le Figaro</a>.</article>
       </div>
     </div>
   </section>
 
   <section>
     <h2>Culture</h2>
-    <div class="themes culture">
-      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« L’Odyssée » en tête des Golden Globes 2027</span>
-        Le film mène les nominations, devant « La Bola Negra » et « L’Invitation », <a href="https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html">selon franceinfo</a>.</article></div>
-      <div class="theme"><article><span class="tag">Livres</span><span class="t">« La Roue rouge » de Soljenitsyne en version condensée</span>
-        Une édition de chapitres choisis permet d’aborder l’immense roman inachevé sur la révolution d’Octobre, <a href="https://www.lemonde.fr/livres/article/2026/12/06/retour-sur-la-roue-rouge-roman-fleuve-d-alexandre-soljenitsyne-sur-la-revolution-d-octobre-alors-qu-en-parait-la-version-condensee-par-l-auteur_6818835_3260.html">d’après Le Monde</a>.</article></div>
-      <div class="theme"><article><span class="tag">Musique</span><span class="t">Voulzy reporte son concert toulousain de mardi</span>
-        Le chanteur suspend trois dates pour raisons de santé, dont celle de Toulouse, <a href="https://www.ladepeche.fr/2026/12/07/il-me-faut-rester-quelques-jours-au-chaud-pourquoi-laurent-voulzy-a-decide-de-reporter-son-concert-a-toulouse-13689727.php">selon La Dépêche du Midi</a>.</article></div>
+    <div class="themes culture" style="grid-template-columns: repeat(3, 1fr)">
+      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« Mariage au goût d’orange »</span>
+        Le film choral de Christophe Honoré, inspiré de sa vie, a compté parmi les belles surprises de Cannes 2026, <a href="https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html">selon franceinfo culture</a>.</article></div>
+      <div class="theme"><article><span class="tag">Livres</span><span class="t">« Kôgun », de Franck Michelin</span>
+        Une histoire inédite de l’armée impériale japonaise, de la mi-XIXe à la mi-XXe siècle, <a href="https://www.lemonde.fr/livres/article/2026/12/08/kogun-de-franck-michelin-est-une-inedite-histoire-de-l-armee-imperiale-japonaise-de-la-mi-xix-a-la-mi-xx-siecle_6819432_3260.html">d’après Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Musique</span><span class="t">La Rumeur, « Vous allez adorer »</span>
+        Les rappeurs croisent leurs textes avec le piano de Chilly Gonzales dans un album salué, <a href="https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html">selon Le Monde</a>.</article></div>
     </div>
-  </section>
-
-  <section>
-    <h2>Carburant à Toulouse</h2>
-    <div class="fuel">
-      <div class="fuel-avg">
-        <span class="lbl">SP95-E10 · prix moyen</span>
-        <span class="big">1,927<small> €/L</small></span>
-        <span class="sub">24 stations relevées · de 1,862 à 1,999 €</span>
-      </div>
-      <ol class="fuel-top">
-        <li><b>1,862 €</b>222 route de Saint-Simon</li>
-        <li><b>1,863 €</b>353 avenue des États-Unis</li>
-        <li><b>1,880 €</b>168 avenue des États-Unis</li>
-      </ol>
-    </div>
-    <p class="src">Dernière mise à jour à 14h33 ce lundi, <a href="https://www.prix-carburants.gouv.fr/">selon prix-carburants.gouv.fr</a>.</p>
   </section>
 
   <section>
     <h2>Marchés</h2>
     <div class="quotes">
-      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 379,47</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,38 %</span></div>
-      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 247,07</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,69 %</span></div>
-      <div class="q"><span class="lbl">Nasdaq</span><span class="big">23 918,33</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−1,11 %</span></div>
+      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 346,75</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,01 % <span>· clôture de lundi</span></span></div>
+      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 222,54</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−1,02 % <span>· lundi soir</span></span></div>
+      <div class="q"><span class="lbl">Nasdaq</span><span class="big">23 826,03</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−1,49 % <span>· lundi soir</span></span></div>
       <div class="q"><span class="lbl">Euro / dollar</span><span class="big">1,09</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,54 %</span></div>
-      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">91,68<small> $</small></span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,05 %</span></div>
-      <div class="q"><span class="lbl">Bitcoin</span><span class="big">47 124,88<small> $</small></span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+1,54 %</span></div>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,48 % <span>· ce matin</span></span></div>
+      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">89,62<small> $</small></span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,30 % <span>· ce matin</span></span></div>
+      <div class="q"><span class="lbl">Bitcoin</span><span class="big">47 628,52<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+2,63 % <span>· ce matin</span></span></div>
     </div>
-    <p class="src">Cours relevés entre 16h16 et 16h31 (<a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a> pour le bitcoin). Wall Street avait déjà reculé vendredi sur les inquiétudes autour de l’IA et de Nvidia (<a href="https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss">BBC</a>).</p>
+    <p class="src">Indices à la clôture de lundi, devises, Brent et bitcoin à 7h30 environ (<a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>). Wall Street recule lundi, alors que l’action Nvidia chute encore avec l’affaire Huang (<a href="https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo">BBC</a>), et la BCE vise une hausse des taux le 17 décembre (<a href="https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html">Le Monde</a>).</p>
   </section>
 </div></div>
 
