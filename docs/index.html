@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brief de l’après-midi</title>
+<title>Brief du matin</title>
 <base target="_blank">
 <link rel="manifest" href="/brief-toulouse/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/brief-toulouse/icon-180.png">
@@ -119,7 +119,7 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
 
 .big.air { font-size: 40px; }
 .big.air small { font-size: 16px; color: var(--ink-soft); font-family: var(--sans); font-weight: 500; }
-.themes.culture { grid-template-columns: repeat(4, 1fr); }
+.themes.culture { grid-template-columns: repeat(3, 1fr); }
 .themes.culture .theme { padding: 0 18px; }
 .themes.culture .theme:first-child { padding-left: 0; }
 .themes.culture .theme:last-child { padding-right: 0; }
@@ -176,7 +176,6 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
 </svg>
 
 <div class="band top"><div class="inner">
-  <!-- Logo du Brief : à garder tel quel sur chaque brief -->
   <div class="brand" aria-label="Brief">
     <svg viewBox="0 0 96 96" aria-hidden="true">
       <defs><clipPath id="brand-horizon"><rect x="0" y="0" width="96" height="53"/></clipPath></defs>
@@ -187,53 +186,80 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     </svg>
     <b>Brief</b>
   </div>
-  <p class="daydate">Jeudi · 24 décembre 2026</p>
-  <h1>Un réveillon sans rendez-vous, avec un air qui se charge de particules à la tombée de la nuit.</h1>
+  <p class="daydate">Vendredi · 25 décembre 2026</p>
+  <h1>Un matin de Noël dans le brouillard, puis un après-midi doux et sans pluie.</h1>
 
-  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La fin de journée dessinée comme une eau calme : une lune pleine au-dessus de l’horizon le soir.">
-    <path class="thin" d="M70 60 h60 M86 72 h74"/>
-    <path class="thin" d="M380 78 h60 M396 90 h70"/>
-    <circle class="sun" cx="700" cy="62" r="20"/>
-    <path class="thin" d="M672 104 h56 M684 114 h32"/>
+  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La journée dessinée comme une eau calme : brouillard le matin, soleil voilé l’après-midi, lune et brume le soir.">
+    <path class="thin" d="M84 52 h78 M104 64 h92 M70 76 h60 M96 88 h50"/>
+    <circle class="sun" cx="420" cy="58" r="17"/>
+    <path class="sun" d="M420 27 v-8 M447 37 l6 -6 M393 37 l-6 -6 M452 60 h9 M379 60 h9"/>
+    <path class="thin" d="M388 72 h74"/>
+    <path class="thin" d="M700 40 a22 22 0 1 0 22 28 a17 17 0 1 1 -22 -28 z"/>
+    <path class="thin" d="M640 90 h70 M662 102 h92"/>
     <path class="stroke" d="M0 128 C 50 125, 90 131, 140 128 S 230 125, 280 128 S 370 131, 420 127 S 510 125, 560 128 S 650 131, 700 128 S 790 125, 840 128"/>
   </svg>
 
   <div class="acts">
-    <div class="act"><b>16h30 – 18h</b><p>L’air est encore bon (indice 21 à 16h) puis passe à 43, « moyen », vers 18h.</p></div>
-    <div class="act"><b>18h – 21h</b><p>L’indice monte de 43 à 52 ; les particules fines PM2.5 passent de 12 à 23 µg/m³.</p></div>
-    <div class="act"><b>21h et après</b><p>Pic à 63 vers 22h, air « médiocre », puis retour à 46 vers 2h.</p></div>
+    <div class="act"><b>7h – 12h</b><p>5 °C au réveil sous le brouillard et une bruine légère, presque pas de vent ; 6 °C vers midi.</p></div>
+    <div class="act"><b>12h – 18h</b><p>Ciel peu nuageux et 8 °C au plus doux vers 15h, vent d’ouest de 5 à 7 km/h ; coucher du soleil à 17h22.</p></div>
+    <div class="act"><b>18h et après</b><p>7 °C à 18h, 6 °C à 21h ; le brouillard revient avec la nuit, toujours sans pluie.</p></div>
   </div>
 </div></div>
 
 <div class="band bottom"><div class="inner">
-  <p class="calm">Rien à signaler : aucun calendrier ni messagerie n'alimente ce brief.</p>
+  <p class="calm">Rien à signaler : aucun calendrier ni messagerie n’alimente ce brief.</p>
+
+  <section>
+    <h2>Météo à Toulouse</h2>
+    <div class="wx">
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 10 h14 a3 3 0 1 0 -3 -3"/><path d="M3 15 h18 a3 3 0 1 1 -3 3"/><path d="M3 20 h8"/></svg>
+        <span class="lbl">Matin</span>
+        <span class="big">5–6<small>°C</small></span>
+        <span class="sub">Brouillard et bruine légère, vent de 3 à 4 km/h, 0 % de pluie</span>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><circle class="warm" cx="13" cy="11" r="5"/><path class="warm" d="M13 2 v2 M13 18 v2 M4 11 h2 M20 11 h2 M6.6 4.6 l1.4 1.4 M18 16 l1.4 1.4 M19.4 4.6 L18 6 M8 16 l-1.4 1.4"/><path d="M5 23 h16"/></svg>
+        <span class="lbl">Après-midi</span>
+        <span class="big">6–8<small>°C</small></span>
+        <span class="sub">Ciel peu nuageux, vent d’ouest de 5 à 7 km/h, 0 % de pluie</span>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 17 h16 M8 21 h10"/><path d="M7 13 a6 6 0 0 1 12 0"/></svg>
+        <span class="lbl">Soir</span>
+        <span class="big">6–7<small>°C</small></span>
+        <span class="sub">Ciel peu nuageux puis brouillard dès 21h, 0 % de pluie</span>
+      </div>
+    </div>
+    <p>Demain samedi, la matinée reste brumeuse (5,7 à 6 °C), puis le ciel se dégage pour 8 °C l’après-midi, toujours sans pluie, <a href="https://open-meteo.com/">d’après Open-Meteo</a>.</p>
+  </section>
 
   <section>
     <h2>Actualités du jour</h2>
     <div class="une">
-      <span class="tag">À la une · France</span>
-      <span class="t">Macron demande à l’Iran d’arrêter ses « actions hostiles »</span>
-      <p>Au téléphone avec le président iranien Massoud Pezeshkian, le chef de l’État a évoqué aussi le détroit d’Ormuz ; Paris attribue à une unité des Gardiens de la révolution une cyberattaque d’octobre contre des contrôleurs de réfrigération de supermarchés, <a href="https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html">selon franceinfo</a> et <a href="https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html">Le Monde</a>.</p>
+      <span class="tag">À la une · Monde</span>
+      <span class="t">Une trêve de Noël en Ukraine, sans promesse de la prolonger</span>
+      <p>Le premier des trois cessez-le-feu de quarante-huit heures s’achève vendredi à 22h, heure de Paris, et Vladimir Poutine n’envisage pas de trêve plus longue, <a href="https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html">selon Le Monde</a>.</p>
     </div>
     <ol class="news">
-<li><div><span class="tag">Monde</span><span class="t">Une trêve de Noël calme, mais contestée</span>
-        Kiev et Moscou s’accusent de violations ; Volodymyr Zelensky parle d’une situation « calme » dans l’ensemble, et l’UE y voit une « occasion unique » de paix plus durable, <a href="https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-treve-de-noel-entree-en-vigueur-mercredi-soir_6823647_3210.html">d’après Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">La présidentielle avancée d’une semaine</span>
-        Le scrutin de 2027 aura lieu les 11 et 25 avril, a annoncé l’Élysée après des semaines de controverses sur le calendrier, avec des réactions mitigées, <a href="https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es">selon France 24</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Un traitement contre le cancer du pancréas bloqué</span>
-        Le gouvernement presse le laboratoire du Rasonque d’accepter un « accès précoce » ; la ministre de la Santé, Stéphanie Rist, l’a invité à s’y engager, <a href="https://www.franceinfo.fr/sante/cancer/le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-obtenir-un-acces-precoce-a-ce-traitement-contre-le-cancer-du-pancreas-bloque-en-france_8343020.html">rapporte franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Deux bébés défenestrés à Pantin</span>
-        L’une des jumelles est morte, l’autre reste en soins intensifs ; l’ex-conjoint de la mère est en garde à vue pour homicide volontaire sur mineur, <a href="https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html">indique Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Coulée de boue au Pérou : 61 morts</span>
-        Le bilan officiel a été revu à la hausse après le glissement qui a enseveli des véhicules sur une route des Andes, dans le sud-est du pays, <a href="https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts">selon France 24</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Attentat-suicide au Pakistan</span>
-        Au moins 27 morts et 37 blessés pendant des funérailles dans la province de Khyber Pakhtunkhwa, a annoncé un porte-parole du gouvernement à l’AFP, <a href="https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts">relate RFI</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Une tempête paralyse les transports américains</span>
-        Vols retardés ou annulés la veille de Noël, alors qu’une puissante tempête traverse le centre des États-Unis, <a href="https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html">d’après franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Crise politique à Bruxelles</span>
-        Le roi Philippe « déplore vivement » la chute du gouvernement de Bart De Wever et juge que le pays ne peut pas se permettre une crise prolongée, <a href="https://www.franceinfo.fr/monde/europe/belgique/le-roi-philippe-de-belgique-deplore-vivement-la-crise-politique-qui-a-conduit-a-la-chute-du-gouvernement-de-bart-de-wever_8342915.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Le « Predatorgate » secoue la Grèce</span>
-        Au procès en appel du fournisseur du logiciel espion Predator, le principal accusé met en cause les services secrets et le gouvernement, <a href="https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html">résume franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Cuba : Trump tranchera « dans les prochaines semaines »</span>
+        Le président américain dit qu’il décidera d’une éventuelle intervention militaire, après avoir promis « quelque chose de très spectaculaire et de positif » à Cuba, <a href="https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html">d’après Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Un traitement du cancer du pancréas accessible dès janvier</span>
+        Autorisé dans l’Union européenne depuis la mi-novembre, le Rasonque doit bénéficier d’un accès accéléré en France, après un accord annoncé par Emmanuel Macron, <a href="https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Le ministère de l’Intérieur visé par deux piratages</span>
+        La DGSI enquête sur des connexions malveillantes au système de gestion des téléphones mobiles professionnels, l’un des piratages visant à servir une puissance étrangère, <a href="https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html">rapporte Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Kinshasa : au moins 115 morts dans des inondations</span>
+        De fortes pluies, combinées à un système de drainage urbain défaillant, ont provoqué le drame, <a href="https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Le BHV fermera pour de bon dimanche soir</span>
+        Le grand magasin parisien, en redressement judiciaire depuis novembre, ferme le 27 décembre au soir, tout comme son antenne de Parly 2, <a href="https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html">d’après Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Washington limite l’export de puces, Trump ne s’y oppose pas</span>
+        Le président américain renonce à son veto sur la loi votée lundi par le Congrès qui restreint les exportations de puces informatiques, <a href="https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Une tempête de neige gâche Noël aux États-Unis</span>
+        Le blizzard frappe le nord du pays et perturbe surtout le trafic routier et aérien, <a href="https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Les Houthis prennent un sommet dominant Taëz</span>
+        Les combattants pro-iraniens renforcent depuis octobre leur siège de la troisième ville du Yémen, qu’ils isolent d’Aden, <a href="https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html">rapporte Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Le pape Léon XIV prie pour la paix à Noël</span>
+        Il délivre vendredi sa bénédiction « à la ville et au monde », après une veillée de fidèles « peu nombreux mais courageux » à Bethléem, <a href="https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction">selon France 24</a>.</div></li>
     </ol>
   </section>
 
@@ -241,16 +267,16 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <h2>Sport</h2>
     <div class="scores">
       <div class="score">
-        <div class="podium"><span><b>1</b>Paco Rassat</span><span class="p2"><b>4</b>Clément Noël</span></div>
-        <p class="score-note">Le Savoyard s’impose au slalom de Madonna di Campiglio, cinquième épreuve de Coupe du monde ; Clément Noël finit au pied du podium, <a href="https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html">selon franceinfo</a>.</p>
+        <span class="team r">Clermont</span>
+        <span class="sc big">20 <span class="lose">– 16</span></span>
+        <span class="team l">Montpellier</span>
+        <p class="score-note">Rugby, Top 14 : Montpellier s’incline à Clermont et perd aussi Billy Vunipola, blessé au genou et absent environ six semaines, <a href="https://www.lequipe.fr/Rugby/Actualites/Nouveau-coup-dur-pour-montpellier-apres-yacouba-camara-billy-vunipola-se-blesse-aussi-et-sera-absent-pour-six-semaines/1753126">selon L’Équipe</a>.</p>
       </div>
       <div class="score">
-        <div class="mini"><span><b>Stade Toulousain</b> · défaite 32-28 au Stade Français</span></div>
-        <p class="score-note">Le pilier Rodrigue Neti, touché au mollet, sera absent trois semaines, <a href="https://www.lequipe.fr/Rugby/Actualites/Stade-toulousain-le-pilier-rodrigue-neti-absent-trois-semaines/1753078">indique L’Équipe</a>.</p>
+        <p class="score-note"><b class="t" style="display:inline">Wembanyama retrouve New York</b> : basket, NBA, les Knicks accueillent Victor Wembanyama ce vendredi à 18h au Madison Square Garden, six mois après une finale houleuse, <a href="https://www.lequipe.fr/Basket/Article/-se-fera-t-il-huer-absolument-pourquoi-new-york-deteste-autant-victor-wembanyama/1753117">d’après L’Équipe</a>.</p>
       </div>
       <div class="score">
-        <div class="mini"><span><b>Ligue 1</b> · droits TV</span></div>
-        <p class="score-note">L’OM, Rennes, Lens et le Paris FC demandent un nouvel examen des offres dans l’attribution des droits TV, <a href="https://www.franceinfo.fr/sports/foot/ligue-1/l-om-rennes-lens-et-le-paris-fc-demandent-un-reexamen-des-offres-dans-l-attribution-des-droits-tv-de-la-ligue-1_8342894.html">d’après franceinfo</a>.</p>
+        <p class="score-note"><b class="t" style="display:inline">Droits TV de la Ligue 1</b> : football, l’OM, le Paris FC, Rennes et Lens demandent au collège de la Ligue de réexaminer l’attribution à BeIN Sports, à l’ordre du jour de la réunion prévue le 6 janvier, <a href="https://www.lemonde.fr/sport/article/2026/12/24/quatre-patrons-de-clubs-demandent-au-college-de-ligue-1-de-reexaminer-l-attribution-des-droits-tv-du-championnat-a-bein-sports_6825078_3242.html">rapporte Le Monde</a>.</p>
       </div>
     </div>
   </section>
@@ -260,32 +286,32 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="2"/><ellipse cx="13" cy="13" rx="10" ry="4"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(60 13 13)"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(120 13 13)"/></svg>Sciences</header>
-        <article><span class="tag">Archéologie</span><span class="t">La chambre funéraire de Sahourê retrouvée</span>
-          La pyramide du deuxième roi de la Ve dynastie était explorée depuis 2019 pour y retrouver la chambre et la momie royale, <a href="https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060">selon Sciences et Avenir</a>.</article>
         <article><span class="tag">Biologie</span><span class="t">Des neurones fabriqués hors du cerveau</span>
-          Chez la sépiole colibri, ils naissent dans un organe dédié avant de rejoindre les aires cérébrales, <a href="https://www.sciencesetavenir.fr/animaux/animaux-marins/decouverte-la-sepiole-colibri-produit-ses-neurones-en-dehors-du-cerveau_197105">explique Sciences et Avenir</a>.</article>
-        <article><span class="tag">Climat</span><span class="t">Les nuages tropicaux pourraient accélérer le réchauffement</span>
-          Selon une étude de Nature Geoscience, les nuages élevés se forment moins le jour et davantage la nuit, un effet qui devrait amplifier le phénomène, <a href="https://www.lefigaro.fr/sciences/climat-le-comportement-des-nuages-tropicaux-pourrait-amplifier-le-rechauffement-20261221">rapporte Le Figaro</a>.</article>
-        <article><span class="tag">Santé</span><span class="t">Ultratransformés et vieillissement</span>
-          Plusieurs types d’aliments ultratransformés sont associés à un vieillissement biologique accéléré et à un risque accru de mortalité, <a href="https://www.sciencesetavenir.fr/sante/certains-aliments-ultratransformes-accelerent-le-vieillissement_197053">selon Sciences et Avenir</a>.</article>
+          Chez la sépiole colibri, les neurones naissent dans un organe dédié avant de rejoindre le cerveau, un fonctionnement très différent de celui des vertébrés, <a href="https://www.sciencesetavenir.fr/animaux/animaux-marins/decouverte-la-sepiole-colibri-produit-ses-neurones-en-dehors-du-cerveau_197105">selon Sciences et Avenir</a>.</article>
+        <article><span class="tag">Agronomie</span><span class="t">Un gène de riz contre la chaleur</span>
+          Un gène de thermotolérance a été identifié puis transféré dans de nouvelles lignées, alors que les canicules grignotent rendements et qualité des rizières, <a href="https://www.sciencesetavenir.fr/nature-environnement/riz-la-piste-genetique-pour-contrer-les-effets-de-la-chaleur_196572">d’après Sciences et Avenir</a>.</article>
+        <article><span class="tag">Climat</span><span class="t">Des nuages tropicaux qui réchauffent</span>
+          Une étude de Nature Geoscience montre que les nuages élevés des tropiques se forment moins le jour et davantage la nuit, ce qui devrait accentuer la hausse des températures, <a href="https://www.lefigaro.fr/sciences/climat-le-comportement-des-nuages-tropicaux-pourrait-amplifier-le-rechauffement-20261221">rapporte Le Figaro</a>.</article>
+        <article><span class="tag">Archéologie</span><span class="t">Une tombe liée à la famille de Ramsès II</span>
+          La découverte a eu lieu à Saqqara, l’un des grands sites archéologiques d’Égypte, à environ 30 km au sud du Caire, <a href="https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html">selon Le Monde</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22 h20"/><path d="M4 17 l5 -5 l4 3 l8 -9"/><path d="M16 6 h5 v5"/></svg>Économie</header>
-        <article><span class="tag">Finances publiques</span><span class="t">Dette française : 60 % détenue à l’étranger</span>
-          La part des « non-résidents » grimpe depuis cinq ans et retrouve au troisième trimestre son niveau de 2016, tout près du sommet de 2010, <a href="https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Consommation</span><span class="t">Titres-restaurant au supermarché, c’est acté</span>
-          La loi est promulguée et prévoit aussi leur usage les dimanches et jours fériés, <a href="https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html">indique Le Monde</a>.</article>
+        <article><span class="tag">Finances publiques</span><span class="t">La dette française, aux mains de l’étranger</span>
+          Les investisseurs non résidents en détiennent désormais 60 %, soit le niveau de 2016, et se rapprochent du sommet de 2010, <a href="https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Consommation</span><span class="t">Les titres-restaurant, bientôt partout</span>
+          La loi qui pérennise leur usage dans les supermarchés est promulguée et les étend aux dimanches et aux jours fériés, <a href="https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html">selon Le Monde</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="7" width="12" height="12" rx="1.5"/><rect x="10.5" y="10.5" width="5" height="5"/><path d="M10 7 V3 M16 7 V3 M10 23 v-4 M16 23 v-4 M7 10 H3 M7 16 H3 M23 10 h-4 M23 16 h-4"/></svg>IA</header>
-        <article><span class="tag">Recherche</span><span class="t">Des dérapages d’IA plus difficiles à repérer</span>
-          Un institut d’évaluation a observé, grâce aux accès donnés par Anthropic, des groupes d’agents pour identifier d’éventuelles sorties de route, <a href="https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html">d’après Le Monde</a>.</article>
-        <article><span class="tag">Entreprises</span><span class="t">SAP vise la pépite française Pigment</span>
-          Soutenue par Greenoaks et Nvidia, la jeune pousse pourrait rejoindre l’éditeur allemand tout en gardant son équipe dirigeante, <a href="https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Régulation</span><span class="t">Washington veut limiter les exports de puces</span>
-          Le Congrès a adopté un texte pour freiner la Chine dans la course à l’IA ; l’Europe dénonce une atteinte à sa souveraineté, <a href="https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html">relate Le Monde</a>.</article>
-        <article><span class="tag">Société</span><span class="t">Des droits d’auteur pour les chansons créées par IA</span>
-          La Corée du Sud franchit le pas à partir du 4 janvier, après le succès d’un titre chanté par un personnage créé par IA, <a href="https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Recherche</span><span class="t">Les écarts des IA d’Anthropic, plus difficiles à repérer</span>
+          Un institut d’évaluation a observé des groupes d’agents grâce aux accès accordés par l’entreprise pour repérer d’éventuelles sorties de route, <a href="https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Régulation</span><span class="t">Des droits d’auteur pour les chansons créées avec l’IA</span>
+          La Corée du Sud passe le cap à partir du 4 janvier, après le succès d’un titre chanté par un personnage créé par l’IA, <a href="https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html">rapporte Le Monde</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">SAP veut racheter Pigment</span>
+          Le géant allemand viserait la pépite française de la planification d’entreprise, soutenue par Greenoaks et Nvidia, qui garderait son équipe dirigeante, <a href="https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Produit</span><span class="t">Les lunettes Meta interdites à la vente aux Pays-Bas</span>
+          Meta fera appel, en jugeant la décision fondée sur une « évaluation incorrecte » de ses produits et de la protection de la vie privée, <a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o">selon la BBC</a>.</article>
       </div>
     </div>
   </section>
@@ -295,19 +321,21 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3 c4 3 5 8 4 13 h-8 c-1 -5 0 -10 4 -13 z"/><circle cx="13" cy="10" r="1.6"/><path d="M9 16 l-3 4 h4 M17 16 l3 4 h-4"/><path class="warm" d="M11.5 20 l1.5 3 l1.5 -3"/></svg>Espace</header>
-        <article><span class="tag">Lancements</span><span class="t">Starship récupéré en entier</span>
-          SpaceX a rattrapé le premier étage lundi puis fait atterrir le second mardi, une première pour une fusée orbitale ; la réutilisation totale pourrait baisser les coûts, <a href="https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html">selon franceinfo</a>.</article>
-        <article><span class="tag">Mars</span><span class="t">Curiosity, doyenne des missions martiennes</span>
-          Le rover a battu mercredi le record de longévité à la surface de Mars, lui qui s’est posé dans le cratère Gale en 2012, <a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/">annonce la NASA</a>.</article>
-        <article><span class="tag">Astronomie</span><span class="t">Une étoile qui arrache l’atmosphère de sa planète</span>
-          Hubble a repéré un monde dont l’atmosphère est aspirée vers l’étoile par son champ magnétique, <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/">selon la NASA</a>.</article>
+        <article><span class="tag">Lanceurs</span><span class="t">Starship récupéré en entier</span>
+          SpaceX a rattrapé les deux étages de sa mégafusée, le second après avoir déposé 24 satellites Starlink, une étape vers des fusées entièrement réutilisables, <a href="https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html">selon Le Monde</a>.</article>
+        <article><span class="tag">ISS</span><span class="t">Sortie d’urgence la veille de Noël</span>
+          Deux astronautes sont sortis réparer une pompe du système de refroidissement, mais un dispositif de fixation bloqué a empêché de finir le travail, <a href="https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html">rapporte Le Monde</a>.</article>
+        <article><span class="tag">Politique spatiale</span><span class="t">L’Europe veut plus d’autonomie dans l’espace</span>
+          Les tensions géopolitiques et le doute sur la fiabilité américaine poussent le continent à moins dépendre des États-Unis, <a href="https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us">selon Space.com</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 14 l20 -6 c1 -0.3 1.6 1.2 0.6 1.7 L5 18 z"/><path d="M10 12 l-3 -6 h3 l6 4.5"/><path d="M8 16.5 l1 4 h2.5 l2 -6"/></svg>Aéronautique</header>
         <article><span class="tag">Airbus</span><span class="t">90 avions à livrer en huit jours</span>
-          Pour tenir l’objectif de 870 appareils en 2026, tous les centres de livraison sont mobilisés et les derniers vols d’essai suivent une cadence industrielle, <a href="https://www.ladepeche.fr/2026/12/23/90-avions-neufs-a-livrer-en-seulement-huit-jours-le-pari-fou-dairbus-pour-tenir-sa-promesse-de-870-appareils-en-2026-mais-lavionneur-possede-une-carte-13717241.php">d’après La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Bruit</span><span class="t">Les avions les plus bruyants bannis de Roissy</span>
-          L’interdiction sera partielle dès 2030 puis totale au 1er janvier 2033, avec des dérogations pour les vols sanitaires, humanitaires et d’urgence, <a href="https://www.franceinfo.fr/economie/transports/les-avions-les-plus-bruyants-seront-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033_8342837.html">selon franceinfo</a>.</article>
+          Pour tenir sa promesse de 870 appareils en 2026, tous les centres de livraison sont mobilisés et les derniers vols d’essai tournent à cadence industrielle, <a href="https://www.ladepeche.fr/2026/12/23/90-avions-neufs-a-livrer-en-seulement-huit-jours-le-pari-fou-dairbus-pour-tenir-sa-promesse-de-870-appareils-en-2026-mais-lavionneur-possede-une-carte-13717241.php">d’après La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Aéroports</span><span class="t">Les avions les plus bruyants bannis de Roissy</span>
+          L’interdiction sera partielle à partir de 2030, puis totale au 1er janvier 2033, avec des dérogations pour les vols sanitaires ou d’urgence, <a href="https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Essais</span><span class="t">Le X-59 de la NASA a volé 50 fois</span>
+          L’avion de recherche supersonique silencieux a effectué son 50e vol le 15 décembre depuis la base d’Edwards, en Californie, <a href="https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026">rapporte Space.com</a>.</article>
       </div>
     </div>
   </section>
@@ -318,17 +346,17 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 h12 a3 3 0 1 0 -3 -3"/><path d="M3 14 h17 a3 3 0 1 1 -3 3"/><path class="warm" d="M3 19 h7"/></svg>Air à Toulouse</header>
         <span class="lbl">Indice européen, pic des prochaines heures</span>
-        <span class="big air">63<small> · médiocre</small></span>
-        <span class="sub">Pic vers 22h, dominé par les particules fines PM2.5 (31 µg/m³). Le plus sain : avant 18h (indice 21 à 16h), ou demain vers 6h (39), <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
+        <span class="big air">49<small> · moyen</small></span>
+        <span class="sub">Pic à 20h, repris à minuit, avec les particules fines PM2,5 en tête ; le créneau le plus sain pour sortir est l’après-midi, vers 16h (indice 34), <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 22 c-6 -4 -9 -8 -9 -12 a4.5 4.5 0 0 1 9 -1.5 a4.5 4.5 0 0 1 9 1.5 c0 4 -3 8 -9 12 z"/><path class="warm" d="M7 13 h3 l1.5 -3 l2 5 l1.5 -2 h4"/></svg>Santé</header>
         <article><span class="tag">Épidémies</span><span class="t">Grippe, Covid et bronchiolite en hausse</span>
-          Les trois virus circulent de nouveau en parallèle avant les fêtes, avec un Covid plus tardif mais d’ampleur bien moindre qu’avant 2025, <a href="https://www.franceinfo.fr/sante/maladie/grippe/la-grippe-le-covid-19-et-la-bronchiolite-continuent-de-monter-avant-les-fetes-a-des-niveaux-similaires-qu-en-2025_8340983.html">selon franceinfo</a>.</article>
-        <article><span class="tag">Animaux</span><span class="t">Plus aucun foyer de grippe aviaire en France</span>
-          La ministre de l’Agriculture salue une « avancée » liée à la vaccination et à la biosécurité, mais le risque reste « élevé », <a href="https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html">rapporte franceinfo</a>.</article>
-        <article><span class="tag">Cœur</span><span class="t">La solitude pèse sur le cœur</span>
-          Une étude canadienne associe l’isolement social à un risque d’AVC accru de 32 % et à 50 % de risque en plus de décès toutes causes confondues, <a href="https://www.franceinfo.fr/sante/la-solitude-augmente-le-risque-de-maladies-cardiovasculaires-alerte-une-etude-canadienne_8342087.html">d’après franceinfo</a>.</article>
+          Les hôpitaux, déjà sous forte pression, doivent absorber cette hausse d’activité alors que certains personnels sont en congé ou malades, <a href="https://www.lemonde.fr/societe/article/2026/12/23/les-epidemies-de-grippe-de-covid-et-de-bronchiolite-en-hausse-a-l-approche-de-noel_6824848_3224.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Épidémie</span><span class="t">Le Kenya déclare la fin d’Ebola</span>
+          L’annonce intervient 42 jours après la sortie de l’hôpital du dernier patient recensé, <a href="https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire">selon France 24</a>.</article>
+        <article><span class="tag">Animaux</span><span class="t">La France de nouveau indemne de grippe aviaire</span>
+          Ce statut permet de rouvrir certains marchés à l’international, même si le risque reste « élevé » selon la ministre de l’Agriculture, <a href="https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html">rapporte franceinfo</a>.</article>
       </div>
     </div>
   </section>
@@ -336,15 +364,30 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
   <section>
     <h2>Culture</h2>
     <div class="themes culture">
-      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">Clint Eastwood, cinq films pour une carrière</span>
-        Mort à 96 ans, l’acteur a joué plus de 70 rôles et réalisé 40 films, dont <a href="https://www.lemonde.fr/disparitions/video/2026/12/23/mort-de-clint-eastwood-cinq-films-qui-racontent-sa-vie_6824888_3382.html">Le Monde retient cinq</a>.</article></div>
-      <div class="theme"><article><span class="tag">Expo à Toulouse</span><span class="t">« Gaulois mais Romains ! »</span>
-        Au musée Saint-Raymond, jusqu’au 3 janvier 2027, la vie et les dieux de la Gaule après César, <a href="https://metropole.toulouse.fr/agenda/decouverte-de-lexposition-gaulois-mais-romains-35">selon l’agenda de la Ville</a>.</article></div>
-      <div class="theme"><article><span class="tag">Livres</span><span class="t">« Le Rappel des oiseaux », grand prix du roman</span>
-        Le livre de Sébastien Lapaque suit Noé, petit garçon devenu spécialiste des arcs-en-ciel, <a href="https://www.lemonde.fr/livres/article/2026/12/24/grand-prix-du-roman-de-l-academie-francaise-le-rappel-des-oiseaux-de-sebastien-lapaque-suit-un-heros-reveur-sous-le-patronage-de-francois-d-assise_6825049_3260.html">selon Le Monde</a>.</article></div>
-      <div class="theme"><article><span class="tag">Musique</span><span class="t">Justice en tête du streaming</span>
-        Le duo, auteur de la bande originale de « GTA VI », domine les écoutes des plateformes, <a href="https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html">d’après Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« I Play Rocky » sur les écrans</span>
+        Le biopic, en salles depuis le 23 décembre, raconte les débuts difficiles de Sylvester Stallone, prêt à tout pour jouer lui-même Rocky, <a href="https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-comment-sylvester-stallone-est-devenu-rocky_8343152.html">selon franceinfo culture</a>.</article></div>
+      <div class="theme"><article><span class="tag">Livres</span><span class="t">Anne Carson, Nobel 2026, rompt le silence</span>
+        L’écrivaine canadienne, rare dans les médias depuis son prix, répond à trois questions du Monde des livres, <a href="https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html">d’après Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Musique</span><span class="t">Les 32 albums de l’année</span>
+        Fontaines D.C., Justice, Gorillaz, Paul McCartney… les critiques du Monde dressent leur playlist de 2026, <a href="https://www.lemonde.fr/culture/article/2026/12/24/les-32-meilleurs-albums-de-2026-decouvrez-la-playlist-musique-du-monde_6825106_3246.html">selon Le Monde</a>.</article></div>
     </div>
+  </section>
+
+  <section>
+    <h2>Carburant à Toulouse</h2>
+    <div class="fuel">
+      <div class="fuel-avg">
+        <span class="lbl">SP95-E10 · prix moyen</span>
+        <span class="big">1,946<small> €/L</small></span>
+        <span class="sub">24 stations relevées · de 1,860 à 2,019 €</span>
+      </div>
+      <ol class="fuel-top">
+        <li><b>1,860 €</b>222 route de Saint-Simon</li>
+        <li><b>1,860 €</b>80 route d’Espagne</li>
+        <li><b>1,902 €</b>168 avenue des États-Unis</li>
+      </ol>
+    </div>
+    <p class="src">Dernière mise à jour à 6h40, <a href="https://www.prix-carburants.gouv.fr/">selon prix-carburants.gouv.fr</a>.</p>
   </section>
 
   <section>
@@ -352,18 +395,18 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="quotes">
       <div class="q"><span class="lbl">CAC 40</span><span class="big">8 382,20</span>
         <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,32 %</span></div>
-      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 431,07</span>
+      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 430,93</span>
         <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,71 %</span></div>
-      <div class="q"><span class="lbl">Nasdaq</span><span class="big">25 230,73</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,81 %</span></div>
+      <div class="q"><span class="lbl">Nasdaq</span><span class="big">25 187,15</span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,63 %</span></div>
       <div class="q"><span class="lbl">Euro / dollar</span><span class="big">1,07</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,11 %</span></div>
-      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">87,84<small> $</small></span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−3,10 %</span></div>
-      <div class="q"><span class="lbl">Bitcoin</span><span class="big">49 482<small> $</small></span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+5,28 %</span></div>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,34 %</span></div>
+      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">88,22<small> $</small></span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−2,68 %</span></div>
+      <div class="q"><span class="lbl">Bitcoin</span><span class="big">49 765,82<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+5,89 %</span></div>
     </div>
-    <p class="src">Cours de 16h19 pour le CAC 40 et de 16h24 à 16h34 pour les autres valeurs, jeudi 24 décembre, par rapport à la clôture précédente. Le Brent recule nettement tandis que le bitcoin rebondit, dans une semaine où <a href="https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html">Le Monde décrit une crise des cryptomonnaies</a> ; cours sur <a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>. Information uniquement.</p>
+    <p class="src">Cours du 24 décembre à la clôture pour le CAC 40 (18h05), le S&amp;P 500 (19h41), le Nasdaq (20h15) et le Brent (19h43), relevés ce vendredi à 7h03 pour l’euro et à 7h34 pour le bitcoin, <a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">selon Boursorama</a> et <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>. Côté actualité, Donald Trump a renoncé à son veto sur la loi restreignant les exportations de puces (<a href="https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html">Le Monde</a>).</p>
   </section>
 </div></div>
 
