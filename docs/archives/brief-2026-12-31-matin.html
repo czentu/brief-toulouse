@@ -50,7 +50,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: 40px; line-height: 
 svg.terrain { display: block; width: 100%; height: auto; margin-bottom: 20px; }
 .stroke { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .thin { fill: none; stroke: var(--ink-grey); stroke-width: 1.6; stroke-linecap: round; }
-.sun { fill: none; stroke: var(--clay); stroke-width: 2; stroke-linecap: round; }
+.sun { fill: none; stroke: var(--clay); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .acts { display: grid; grid-template-columns: repeat(3, 1fr); }
 .act { padding: 4px 24px; border-left: 1px solid var(--hairline); min-width: 0; }
 .act:first-child { padding-left: 0; border-left: 0; }
@@ -119,7 +119,8 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
 
 .big.air { font-size: 40px; }
 .big.air small { font-size: 16px; color: var(--ink-soft); font-family: var(--sans); font-weight: 500; }
-.themes.culture { grid-template-columns: repeat(3, 1fr); }
+.themes.culture { grid-template-columns: repeat(4, 1fr); }
+.themes.culture.three { grid-template-columns: repeat(3, 1fr); }
 .themes.culture .theme { padding: 0 18px; }
 .themes.culture .theme:first-child { padding-left: 0; }
 .themes.culture .theme:last-child { padding-right: 0; }
@@ -152,7 +153,7 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
   .act, .wx > div, .theme { padding: 14px 0; border-left: 0; border-top: 1px solid var(--hairline); }
   .act:first-child, .wx > div:first-child, .theme:first-child { border-top: 0; padding-top: 0; }
   .news { grid-template-columns: 1fr; }
-  .themes.culture { grid-template-columns: 1fr; }
+  .themes.culture, .themes.culture.three { grid-template-columns: 1fr; }
   .themes.culture .theme { padding: 14px 0; }
   .fuel { grid-template-columns: 1fr; }
   .fuel-avg { padding: 16px 0; }
@@ -187,20 +188,24 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     </svg>
     <b>Brief</b>
   </div>
-  <p class="daydate">Lundi · 30 novembre 2026</p>
-  <h1>Un lundi frais et sans vent, gris le matin puis nuageux, avec l’arrêt Sarkozy attendu cet après-midi.</h1>
+  <p class="daydate">Jeudi · 31 décembre 2026</p>
+  <h1>Dernier jour de 2026 sous la bruine, entre 9 et 10 °C et un vent d’ouest qui souffle fort le matin.</h1>
 
-  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La journée dessinée comme une eau calme : voile de nuages le matin, ciel couvert l’après-midi, lune le soir.">
-    <path class="thin" d="M84 52 h78 M104 64 h92 M70 76 h60"/>
-    <path class="thin" d="M388 56 h74 M404 68 h62 M376 80 h58"/>
-    <path class="sun" d="M652 36 a20 20 0 1 0 20 28 a16 16 0 0 1 -20 -28 z"/>
+  <svg class="terrain" viewBox="0 0 840 170" role="img" aria-label="La journée dessinée comme une eau calme : bruine et vent le matin, ciel couvert l’après-midi, lune le soir.">
+    <path class="thin" d="M60 40 h80 M80 52 h92 M50 64 h60"/>
+    <path class="thin" d="M96 82 l-5 12 M118 82 l-5 12 M140 82 l-5 12 M162 82 l-5 12"/>
+    <path class="thin" d="M330 48 h92 M350 60 h84 M320 72 h64"/>
+    <path class="thin" d="M360 88 l-5 12 M384 88 l-5 12 M408 88 l-5 12"/>
+    <path class="sun" d="M690 36 a24 24 0 1 0 26 34 a19 19 0 0 1 -26 -34 z"/>
+    <path class="thin" d="M560 52 h70 a11 11 0 1 0 -11 -11"/>
+    <path class="thin" d="M580 72 h86 a10 10 0 1 1 -10 10"/>
     <path class="stroke" d="M0 128 C 50 125, 90 131, 140 128 S 230 125, 280 128 S 370 131, 420 127 S 510 125, 560 128 S 650 131, 700 128 S 790 125, 840 128"/>
   </svg>
 
   <div class="acts">
-    <div class="act"><b>7h – 12h</b><p>8 à 9 °C sous un ciel gris, avec une bruine légère jusqu’à 11h et presque pas de vent.</p></div>
-    <div class="act"><b>12h – 18h</b><p>Nuageux, 10 °C au plus doux vers 15h ; le soleil se couche à 17h19.</p></div>
-    <div class="act"><b>18h et après</b><p>9 °C à 18h puis 7 °C vers minuit, sous un vent faible qui tourne au sud-est.</p></div>
+    <div class="act"><b>7h – 12h</b><p>Bruine autour de 9 °C, avec des rafales de vent d’ouest qui montent jusqu’à 59 km/h.</p></div>
+    <div class="act"><b>12h – 18h</b><p>Ciel couvert et environ 10 °C, le point le plus doux de la journée.</p></div>
+    <div class="act"><b>18h et après</b><p>7 à 8 °C pour la soirée et la nuit du réveillon ; le métro circule toute la nuit.</p></div>
   </div>
 </div></div>
 
@@ -211,53 +216,53 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <h2>Météo à Toulouse</h2>
     <div class="wx">
       <div>
-        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M7 16 a4 4 0 0 1 0.5 -8 a5.5 5.5 0 0 1 10.5 1.5 a3.2 3.2 0 0 1 -0.5 6.5 z"/><path d="M9 20 l-1 2 M13 20 l-1 2 M17 20 l-1 2"/></svg>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 12 h16 a4 4 0 1 0 -4 -4"/><path d="M8 17 l-1.5 4 M13 17 l-1.5 4 M18 17 l-1.5 4"/></svg>
         <span class="lbl">Matin</span>
-        <span class="big">8–9<small>°C</small></span>
-        <span class="sub">Ciel gris, bruine légère jusqu’à 11h · vent 5 km/h · pluie 0 %</span>
+        <span class="big">9<small>°C</small></span>
+        <span class="sub">Bruine, rafales d’ouest jusqu’à 59 km/h</span>
       </div>
       <div>
-        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M7 19 a4 4 0 0 1 0.5 -8 a5.5 5.5 0 0 1 10.5 1.5 a3.2 3.2 0 0 1 -0.5 6.5 z"/></svg>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 17 h16 M8 21 h10"/><path d="M7 13 a6 6 0 0 1 12 0"/></svg>
         <span class="lbl">Après-midi</span>
-        <span class="big">9–10<small>°C</small></span>
-        <span class="sub">Nuageux · vent 2 à 5 km/h, rafales jusqu’à 11 · pluie 0 %</span>
+        <span class="big">10<small>°C</small></span>
+        <span class="sub">Ciel couvert</span>
       </div>
       <div>
-        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M18 16 a8 8 0 1 1 -8 -11 a6 6 0 0 0 8 11 z"/></svg>
-        <span class="lbl">Soir</span>
-        <span class="big">9–7<small>°C</small></span>
-        <span class="sub">Nuageux · vent faible, sud-est après 21h · pluie 0 %</span>
+        <svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path class="warm" d="M17 5 a8 8 0 1 0 5 13 a6.5 6.5 0 0 1 -5 -13 z"/></svg>
+        <span class="lbl">Soir et nuit</span>
+        <span class="big">7–8<small>°C</small></span>
+        <span class="sub">Fraîcheur sur la nuit du réveillon</span>
       </div>
     </div>
-    <p>Journée sèche et douce pour la saison ; demain, le matin descend à 3 °C vers 8h avant de remonter à 10 °C, toujours sans pluie, <a href="https://open-meteo.com/">d’après Open-Meteo</a>.</p>
+    <p>Une matinée humide puis un après-midi couvert, d’après la <a href="https://www.ouest-france.fr/meteo/region-occitanie/toulouse-31000/la-meteo-du-jour-a-toulouse-127682dc-9f36-4071-8829-62fa63b2f4ea">prévision du jour d’Ouest-France</a> ; <a href="https://meteofrance.com/previsions-meteo-france/toulouse/31000">Météo-France</a> annonce aussi une pluie faible en début de journée, autour de 9 °C.</p>
   </section>
 
   <section>
     <h2>Actualités du jour</h2>
     <div class="une">
-      <span class="tag">À la une · Monde</span>
-      <span class="t">L’Espagne bascule à droite, avec l’extrême droite en appui</span>
-      <p>Le Parti populaire de Feijoo arrive en tête et dépasse la majorité absolue avec Vox ; Pedro Sanchez reconnaît sa défaite après huit ans au pouvoir, <a href="https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html">selon Le Monde</a>.</p>
+      <span class="tag">À la une · France</span>
+      <span class="t">La tempête Éric arrive vendredi sur l’ouest du pays</span>
+      <p>Six départements passent en vigilance orange pour le vent ou la pluie-inondation, avec des rafales de 90 à 110 km/h dans les terres et jusqu’à 130 km/h sur les côtes bretonnes et normandes, <a href="https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html">selon franceinfo</a>.</p>
     </div>
     <ol class="news">
-      <li><div><span class="tag">France</span><span class="t">Sarkozy fixé sur son sort cet après-midi</span>
-        La cour d’appel de Paris rend son arrêt dans l’affaire du financement libyen ; prison ferme, peine aménageable ou relaxe, quatre scénarios sont possibles, <a href="https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Le gaz grimpe encore au 1er décembre</span>
-        Le prix de référence atteindra 206,26 € le mégawattheure, contre 140,10 € au début des frappes américano-israéliennes sur l’Iran, <a href="https://www.franceinfo.fr/environnement/energie/la-facture-de-gaz-s-alourdit-encore-en-decembre-nouvelle-consequence-de-la-guerre-au-moyen-orient-et-d-une-bataille-pour-s-approvisionner-avant-l-hiver_8301480.html">d’après franceinfo</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Mobilisation des agents publics mardi</span>
-        Les 5,8 millions d’agents sont appelés à se mobiliser pour les salaires ; la SNCF et la RATP annoncent « pas d’impact » sur leur trafic, <a href="https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">France</span><span class="t">Budget 2027 : une semaine de négociations</span>
-        Le Sénat a voté la partie « recettes » ; Sébastien Lecornu reçoit cette semaine les chefs de groupe pour chercher un compromis, <a href="https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html">selon franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Gaza : feu vert à un déploiement pilote</span>
-        Israël approuve l’envoi d’une première force internationale de stabilisation, prévue par le cessez-le-feu d’octobre 2025, <a href="https://www.franceinfo.fr/monde/proche-orient/israel-palestine/israel-approuve-un-deploiement-pilote-de-la-force-internationale-de-stabilisation-chargee-de-preparer-l-apres-guerre-dans-la-bande-de-gaza_8306481.html">d’après franceinfo</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Ebola : plus de 6 000 morts en RD Congo</span>
-        Les essais de deux vaccins expérimentaux commencent aujourd’hui dans l’est du pays, dans un climat d’insécurité et de défiance, <a href="https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html">selon Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">L’Estonie ferme sa frontière avec la Russie</span>
-        Les derniers voyageurs passent aujourd’hui ; la décision fait suite à une tentative de sabotage déjouée début novembre, <a href="https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-officiellement-sa-frontiere-avec-la-russie_6816226_3210.html">rapporte Le Monde</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Riyad et les Houthis échangent des frappes</span>
-        L’Arabie saoudite dit avoir touché le port yéménite de Ras Isa et intercepté des tirs visant Jeddah, <a href="https://www.france24.com/fr/moyen-orient/20261130-moyen-orient-en-direct-forces-saoudiennes-houthis-echangent-frappes-yemen-israel-liban-iran">selon France 24</a>.</div></li>
-      <li><div><span class="tag">Monde</span><span class="t">Le procès Duterte s’ouvre à La Haye</span>
-        L’ancien président philippin comparaît devant la Cour pénale internationale pour trois chefs de crimes contre l’humanité, <a href="https://www.rfi.fr/fr/asie-pacifique/20261129-philippines-ouverture-du-proc%C3%A8s-de-l-ex-pr%C3%A9sident-duterte-devant-la-cpi-pour-crimes-contre-l-humanit%C3%A9">d’après RFI</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">La trêve du Nouvel An tient entre Moscou et Kiev</span>
+        Le cessez-le-feu de 48 heures est entré en vigueur mercredi soir, après de nombreuses frappes la veille, <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html">rapporte franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Cuba durcit le ton après les bombardements américains</span>
+        Des opposants sont interpellés à La Havane et Miguel Díaz-Canel appelle à résister à Washington, <a href="https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html">d’après Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Trump réfléchit à de nouvelles frappes sur l’Iran</span>
+        L’option aurait été évoquée mercredi avec ses proches conseillers, dont JD Vance, <a href="https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion">selon France 24</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Le budget 2027 passe l’épreuve du Conseil constitutionnel</span>
+        L’essentiel est validé, mais la « taxe lapin » sur les rendez-vous médicaux manqués est censurée, <a href="https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html">d’après franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">2026, l’année la plus chaude jamais mesurée en France</span>
+        Environ 15 °C de moyenne, avec des températures au-dessus de la normale pendant 310 jours, <a href="https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html">selon Météo-France cité par franceinfo</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Israël frappe un car dans le nord du Liban</span>
+        L’armée israélienne parle d’armes du Hezbollah, que le mouvement dément ; l’armée libanaise n’en a trouvé aucune, <a href="https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html">rapporte franceinfo</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Une ministre quitte le gouvernement</span>
+        Sabrina Roubache, chargée de l’Apprentissage, a présenté sa démission ; un remaniement est attendu dans les prochaines semaines, <a href="https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html">d’après Le Monde</a>.</div></li>
+      <li><div><span class="tag">France</span><span class="t">Cyberattaques : le gouvernement veut accélérer</span>
+        Après une vague d’intensité inédite, Sébastien Lecornu demande à l’Anssi de renforcer son soutien aux ministères, <a href="https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html">selon Le Monde</a>.</div></li>
+      <li><div><span class="tag">Monde</span><span class="t">Les morts en mer de migrants presque doublent en un an</span>
+        Au moins 4 400 morts ou disparus en 2026 d’après le HCR, alors même que les arrivées en Europe baissent, <a href="https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/au-moins-4-400-migrants-sont-morts-ou-ont-disparu-en-mer-en-2026-pres-de-deux-fois-plus-qu-en-2025_8314818.html">relève franceinfo</a>.</div></li>
     </ol>
   </section>
 
@@ -265,17 +270,20 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <h2>Sport</h2>
     <div class="scores">
       <div class="score">
-        <span class="team r">France</span>
-        <span class="sc big">40 <span class="lose">– 34</span></span>
-        <span class="team l">Afrique du Sud</span>
-        <p class="score-note">Rugby, dimanche à Twickenham : un essai après la sirène offre aux Bleus le premier Championnat des nations, <a href="https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html">selon franceinfo</a>.</p>
+        <span class="team r">Aston Villa</span>
+        <span class="sc big">2 <span class="lose">– 5</span></span>
+        <span class="team l">Liverpool</span>
+        <p class="score-note">Premier League, mercredi : menés 2-0 après quarante minutes et à onze contre dix, les Reds s’imposent 5-2 à Villa Park, tandis que Chelsea l’emporte 4-0 à Ipswich, <a href="https://www.lequipe.fr/Football/Actualites/Mene-2-0-apres-quarante-minutes-liverpool-s-impose-largement-face-a-aston-villa/1753954">selon L’Équipe</a>.</p>
       </div>
       <div class="score">
-        <div class="mini"><span><b>Toulouse 3</b> – 2 Rennes</span><span><b>Monaco 3</b> – 1 Lyon</span><span><b>Marseille 2</b> – 0 Auxerre</span></div>
-        <p class="score-note">Ligue 1 : le TFC reçoit le PSG vendredi, <a href="https://www.lequipe.fr/Football/Actualites/-on-a-fait-preuve-de-beaucoup-de-courage-aujourd-hui-toulouse-au-presque-parfait-contre-rennes/1747355">raconte L’Équipe</a>.</p>
+        <div class="mini"><span><b>Boston 115</b> – 100 Chicago</span><span>Paris 73 – <b>80 Étoile Rouge</b></span><span>Le Mans 83 – <b>93 Hapoël Jérusalem</b></span></div>
+        <p class="score-note">Boston signe sa 13e victoire de suite en NBA ; Paris concède une quatrième défaite d’affilée en Euroligue, <a href="https://www.lequipe.fr/Basket/Actualites/Boston-fait-plier-chicago-et-signe-sa-13e-victoire-de-suite-pour-conclure-un-mois-de-decembre-parfait/1753966">d’après L’Équipe</a>.</p>
       </div>
       <div class="score">
-        <p class="score-note" style="margin-top:0"><b>Natation</b> : Léon Marchand ouvre ses Mondiaux en petit bassin à Pékin cette nuit avec les séries du 200 m 4 nages, et vise le record du monde sur 400 m 4 nages, <a href="https://www.franceinfo.fr/sports/natation/leon-marchand/sur-le-400-m-4-nages-il-devrait-aller-chercher-le-record-du-monde-leon-marchand-concentre-sur-ses-courses-fetiches-pour-mieux-regner-aux-mondiaux-en-petit-bassin_8301360.html">d’après franceinfo</a>.</p>
+        <span class="team r">Luke Humphries</span>
+        <span class="sc big">4 <span class="lose">– 1</span></span>
+        <span class="team l">Jermaine Wattimena</span>
+        <p class="score-note">Humphries file en quarts du Championnat du monde de fléchettes à Londres ; Stephen Bunting est éliminé par Ross Smith, <a href="https://www.lequipe.fr/Flechettes/Actualites/Luke-humphries-en-quarts-de-finale-du-championnat-du-monde-pas-stephen-bunting-battu-par-ross-smith/1753948">selon L’Équipe</a>.</p>
       </div>
     </div>
   </section>
@@ -285,32 +293,32 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="2"/><ellipse cx="13" cy="13" rx="10" ry="4"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(60 13 13)"/><ellipse cx="13" cy="13" rx="10" ry="4" transform="rotate(120 13 13)"/></svg>Sciences</header>
-        <article><span class="tag">Espace</span><span class="t">Dimorphos, quatre ans après le choc</span>
-          La sonde européenne Hera livre ses premières images de l’astéroïde percuté par la Nasa : le cratère est hors norme et l’ensemble s’est transformé de façon inattendue, <a href="https://www.sciencesetavenir.fr/espace/dimorphos-apres-le-choc-les-images-qui-surprennent-les-scientifiques_196590">selon Sciences et Avenir</a>.</article>
-        <article><span class="tag">Biologie</span><span class="t">Une « colle » à chromosomes contre l’infertilité</span>
-          Une équipe allemande réduit chez la souris les anomalies des ovocytes âgés ; l’objectif est d’améliorer les fécondations in vitro, <a href="https://www.lemonde.fr/sciences/article/2026/11/29/une-colle-a-chromosomes-pour-lutter-contre-l-infertilite_6816366_1650684.html">d’après Le Monde</a>.</article>
-        <article><span class="tag">Environnement</span><span class="t">Des oiseaux marins pour repérer les pêcheurs illégaux</span>
-          Équipés de micros et de GPS, fous de Bassan et puffins ont capté des moteurs de navires absents des systèmes de suivi, <a href="https://www.lefigaro.fr/sciences/des-oiseaux-marins-transformes-en-mouchards-pour-traquer-des-navires-de-peche-illegaux-20261128">rapporte Le Figaro</a>.</article>
-        <article><span class="tag">Archéologie</span><span class="t">Une femme de plus de 2 000 ans sort d’une tourbière</span>
-          Première du genre trouvée en Irlande du Nord, elle a été abandonnée décapitée dans la tourbe, et le public irlandais l’a aussitôt adoptée, <a href="https://www.sciencesetavenir.fr/archeo-paleo/une-femme-decapitee-il-y-a-plus-de-2000-ans-decouverte-en-irlande-du-nord_196584">selon Sciences et Avenir</a>.</article>
+        <article><span class="tag">Climat</span><span class="t">L’océan a surchauffé en 2026</span>
+          Les anomalies de température ont grimpé toute l’année, aggravées par le « super El Niño » en cours depuis mai, avec des effets sur les écosystèmes marins, <a href="https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html">explique Le Monde</a>.</article>
+        <article><span class="tag">Physique</span><span class="t">Pourquoi la glace glisse, enfin élucidé</span>
+          Des chercheurs de Suède, d’Allemagne et de Chine ont percé ce mystère d’hiver, et l’explication est plus complexe qu’on le croyait, <a href="https://www.franceinfo.fr/sciences/on-sait-enfin-pourquoi-la-glace-glisse_8350262.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Biologie</span><span class="t">Des cellules « planimales » au Japon</span>
+          Des chercheurs ont intégré l’ADN d’une algue dans des cellules animales, une piste pour des applications en médecine, <a href="https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html">d’après franceinfo</a>.</article>
+        <article><span class="tag">Archéologie</span><span class="t">Des races de chiens déjà là au Moyen Âge</span>
+          Des analyses ADN de chiens anciens montrent que des races génétiquement distinctes sont apparues plus tôt que prévu, <a href="https://www.sciencesetavenir.fr/archeo-paleo/levrier-teckel-pointer-comment-l-adn-permet-de-reecrire-l-histoire-des-races-canines_197230">selon Sciences et Avenir</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22 h20"/><path d="M4 17 l5 -5 l4 3 l8 -9"/><path d="M16 6 h5 v5"/></svg>Économie</header>
-        <article><span class="tag">Prix</span><span class="t">Négociations tendues entre industriels et distributeurs</span>
-          Les discussions annuelles sur les prix alimentaires démarrent mardi et courent jusqu’à fin février 2027, avec une hausse attendue, <a href="https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Emploi</span><span class="t">Presque tous les Français connaissent le chômage</span>
-          Une étude de l’Unedic sur les personnes nées en 1978 montre que la plupart ont été au chômage au moins une fois, <a href="https://www.franceinfo.fr/economie/emploi/chomage/le-chomage-concerne-presque-tous-les-francais-a-un-moment-de-leur-vie-revele-une-etude-de-l-unedic-fondee-sur-une-classe-d-age_8306406.html">d’après franceinfo</a>.</article>
+        <article><span class="tag">Commerce</span><span class="t">Washington ferme son marché aux voitures chinoises</span>
+          Donald Trump a signé la loi, l’une des plus grosses mesures sur l’automobile depuis des décennies, motivée par la sécurité nationale et l’emploi, <a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o">selon la BBC</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">LVMH et l’héritier d’Hermès mettent fin à leur bataille</span>
+          Les procédures judiciaires avec Nicolas Puech, qui réclamait plus de 14 milliards d’euros, s’arrêtent, <a href="https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html">annonce franceinfo</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="7" width="12" height="12" rx="1.5"/><rect x="10.5" y="10.5" width="5" height="5"/><path d="M10 7 V3 M16 7 V3 M10 23 v-4 M16 23 v-4 M7 10 H3 M7 16 H3 M23 10 h-4 M23 16 h-4"/></svg>IA</header>
-        <article><span class="tag">Sécurité</span><span class="t">Firefox traque ses failles avec l’IA</span>
-          Sept mois après 271 failles repérées par des modèles d’IA, la chasse aux bugs occupe un quart des efforts du navigateur, <a href="https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html">selon 01net</a>.</article>
-        <article><span class="tag">Entreprises</span><span class="t">Jensen Huang devant le Congrès</span>
-          Le patron réintégré de Nvidia est entendu à huis clos par les parlementaires américains, qui s’interrogent sur son retour, <a href="https://www.bbc.co.uk/news/articles/c6174w90yr4eo">d’après la BBC</a>.</article>
-        <article><span class="tag">Société</span><span class="t">L’agence du médicament met en garde contre l’IA médicale</span>
-          L’ANSM signale des surdosages et des erreurs de médicaments liés à des conseils d’IA et craint une multiplication des incidents, <a href="https://www.lemonde.fr/societe/article/2026/11/26/l-agence-du-medicament-pointe-les-risques-de-consulter-l-ia-pour-des-conseils-medicaux_6815395_3224.html">selon Le Monde</a>.</article>
-        <article><span class="tag">Infrastructure</span><span class="t">Un million de satellites pour calculer en orbite</span>
-          Les États-Unis approuvent le projet Starmind de SpaceX, présenté comme le moyen le moins coûteux de répondre à la demande de calcul, <a href="https://www.bbc.co.uk/news/articles/cwp836l8n1jgo">selon la BBC</a>.</article>
+        <article><span class="tag">Entreprises</span><span class="t">Google se fait voler des secrets de Gemini 4</span>
+          Le groupe travaille avec le FBI après une intrusion par un identifiant d’employé dans un espace de test, <a href="https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Recherche</span><span class="t">L’IA débusque des données falsifiées en science</span>
+          Des start-up ont passé au crible des milliers d’articles et pointent des travaux d’éminents chercheurs, dont le prix Nobel David Baker, <a href="https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Argent</span><span class="t">Puces Nvidia : une société inculpée à Singapour</span>
+          Megaspeed est poursuivie pour infractions financières, soupçonnée d’avoir détourné des puces vers la Chine, <a href="https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Régulation</span><span class="t">La Corée du Sud ouvre le droit d’auteur aux chansons créées avec l’IA</span>
+          La mesure s’applique à partir du 4 janvier, après des mois de débats et le succès d’un titre chanté par un personnage généré, <a href="https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html">explique Le Monde</a>.</article>
       </div>
     </div>
   </section>
@@ -320,21 +328,21 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3 c4 3 5 8 4 13 h-8 c-1 -5 0 -10 4 -13 z"/><circle cx="13" cy="10" r="1.6"/><path d="M9 16 l-3 4 h4 M17 16 l3 4 h-4"/><path class="warm" d="M11.5 20 l1.5 3 l1.5 -3"/></svg>Espace</header>
-        <article><span class="tag">Station spatiale</span><span class="t">Un cargo Cygnus XL part pour l’ISS</span>
-          Une Falcon 9 a lancé dimanche le cargo de Northrop Grumman avec plus de 5 tonnes de fret, dont des expériences sur les cultures spatiales, <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25">selon Space.com</a>.</article>
-        <article><span class="tag">Vols habités</span><span class="t">Retour sur Terre du premier astronaute étranger de Tiangong</span>
-          Le Pakistanais Muhammad Zeeshan Ali a regagné la Terre dimanche avec deux collègues chinois, <a href="https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission">d’après Space.com</a>.</article>
-        <article><span class="tag">Exploration</span><span class="t">BepiColombo en orbite autour de Mercure</span>
-          Après huit ans de voyage, les deux sondes européenne et japonaise doivent se séparer pour étudier la planète et son champ magnétique, <a href="https://www.sciencesetavenir.fr/espace/exploration/la-mission-bepicolombo-est-entree-dans-l-orbite-de-mercure-apres-huit-ans-de-voyage_196351">selon Sciences et Avenir</a>.</article>
+        <article><span class="tag">ISS</span><span class="t">Le circuit de refroidissement de l’ISS est réparé</span>
+          Anil Menon et Joshua Kutryk ont terminé la réparation lors d’une troisième sortie, après la panne d’un circuit de refroidissement externe. L’ISS avait dû éteindre ses équipements non essentiels, <a href="https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html">rapporte franceinfo</a>.</article>
+        <article><span class="tag">Lancements</span><span class="t">La Chine tire 99 fusées en 2026</span>
+          Un record, dont 66 lancements commerciaux, et un astronaute pakistanais en route vers Tiangong. 2027 s’annonce encore plus chargée, <a href="https://www.sciencesetavenir.fr/espace/la-chine-annonce-un-record-de-99-lancements-spatiaux-en-2026_197238">selon Sciences et Avenir</a>.</article>
+        <article><span class="tag">Artemis</span><span class="t">Artemis III passe au test de remplissage</span>
+          La « short stack » du lanceur SLS a roulé lundi vers le pas de tir 39B de Kennedy pour un essai de remplissage des réservoirs, avant une mission en orbite basse avec Luca Parmitano, <a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/">explique la NASA</a>.</article>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 14 l20 -6 c1 -0.3 1.6 1.2 0.6 1.7 L5 18 z"/><path d="M10 12 l-3 -6 h3 l6 4.5"/><path d="M8 16.5 l1 4 h2.5 l2 -6"/></svg>Aéronautique</header>
-        <article><span class="tag">Airbus</span><span class="t">À bord de l’A350F, le futur cargo d’Airbus</span>
-          Pendant la visite d’Emmanuel Macron, les essais en vol ont fait une pause pour laisser monter la presse ; l’appareil vise le marché du fret face à Boeing, <a href="https://www.ladepeche.fr/2026/11/25/reportage-visite-exceptionnelle-a-bord-de-la350f-le-tout-nouvel-avion-cargo-dairbus-qui-entend-detroner-boeing-sur-le-marche-du-fret-aerien-13670769.php">rapporte La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Occitanie</span><span class="t">Tarbes veut devenir le champion du recyclage d’avions</span>
-          Tarmac Aerosave investit 30 millions d’euros dans une zone de démantèlement de 15 000 m², <a href="https://www.ladepeche.fr/2026/11/25/nous-sommes-tout-sauf-un-cimetiere-a-avions-a-tarbes-tarmac-aerosave-veut-devenir-le-champion-europeen-du-recyclage-des-avions-13671241.php">selon La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Toulouse</span><span class="t">Un ATR 72 devenu bombardier d’eau attire les investisseurs</span>
-          Kepplair Evolution porte Aerospace Angels à soixante nouveaux membres et 2,5 millions d’euros investis en 2026, <a href="https://www.ladepeche.fr/2026/11/27/une-centaine-de-membres-25-meur-investis-en-2026-avec-son-atr-72-transforme-en-bombardier-deau-kepplair-evolution-dope-le-reseau-toulousain-aerospace-13672247.php">d’après La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Occitanie</span><span class="t">Un A380 de Qatar Airways se pose à Tarbes</span>
+          L’avion, en service depuis douze ans, a rejoint Tarmac Aerosave à Tarbes-Lourdes-Pyrénées en provenance de Doha, <a href="https://www.ladepeche.fr/2026/12/30/fin-de-parcours-un-airbus-a380-de-qatar-airways-entre-en-service-il-y-a-tout-juste-douze-ans-se-pose-chez-tarmac-aerosave-a-tarbes-13724914.php">raconte La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Sécurité aérienne</span><span class="t">Un A220 de Delta frôle un jet d’affaires au-dessus du Kansas</span>
+          La quasi-collision du 27 décembre est venue d’une descente non autorisée du Cessna Citation, <a href="https://www.ladepeche.fr/2026/12/29/collision-evitee-de-justesse-un-airbus-a220-de-delta-et-un-cessna-citation-frolent-laccident-au-dessus-du-kansas-13723707.php">d’après La Dépêche du Midi</a>.</article>
+        <article><span class="tag">Supersonique</span><span class="t">L’avion silencieux de la NASA survolera des zones habitées</span>
+          Dès 2027, le X-59 volera au-dessus de villes pour recueillir le ressenti des habitants sur son bang atténué, <a href="https://www.ladepeche.fr/2026/12/28/voler-plus-vite-que-le-son-sans-faire-de-bang-la-nasa-passe-a-lepreuve-du-terrain-son-avion-experimental-supersonique-sapprete-a-survoler-des-zones-13722446.php">selon La Dépêche du Midi</a>.</article>
       </div>
     </div>
   </section>
@@ -344,31 +352,31 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="themes two">
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 h12 a3 3 0 1 0 -3 -3"/><path d="M3 14 h17 a3 3 0 1 1 -3 3"/><path class="warm" d="M3 19 h7"/></svg>Air à Toulouse</header>
-        <span class="lbl">Indice européen, pic des prochaines heures</span>
-        <span class="big air">44<small> · moyen</small></span>
-        <span class="sub">Pic vers 20h et 22h, avec les particules fines (PM2.5) en tête ; le moment le plus sain pour sortir est autour de 16h, où l’indice tombe à 26, <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
+        <span class="lbl">Indice européen, pic de la journée</span>
+        <span class="big air">29<small> · correct</small></span>
+        <span class="sub">Pic à 14h, dominé par l’ozone (78 µg/m³) ; l’air est le plus sain en soirée, avec un indice de 24 dès 18h puis 23 vers 22h, <a href="https://open-meteo.com/en/docs/air-quality-api">selon Open-Meteo</a>.</span>
       </div>
       <div class="theme">
         <header><svg class="ico" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 22 c-6 -4 -9 -8 -9 -12 a4.5 4.5 0 0 1 9 -1.5 a4.5 4.5 0 0 1 9 1.5 c0 4 -3 8 -9 12 z"/><path class="warm" d="M7 13 h3 l1.5 -3 l2 5 l1.5 -2 h4"/></svg>Santé</header>
-        <article><span class="tag">Grippe</span><span class="t">Moins de vaccinés chez les plus de 65 ans</span>
-          On compte 500 000 vaccinations de moins qu’en 2025 à la même date dans cette tranche d’âge, même si la campagne progresse avec près de 9,2 millions de vaccinés, <a href="https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html">selon franceinfo</a>.</article>
-        <article><span class="tag">Recherche</span><span class="t">Un essai contre Alzheimer démarre au CHU de Toulouse</span>
-          Il teste une injection de cellules souches adultes pour ralentir la maladie, voire la stopper, <a href="https://www.ladepeche.fr/2026/11/30/ralentir-la-progression-de-la-maladie-dalzheimer-et-peut-etre-la-stopper-grace-a-des-cellules-souches-adultes-un-essai-innovant-a-demarre-au-chu-de-13674021.php">d’après La Dépêche du Midi</a>.</article>
-        <article><span class="tag">Épidémie</span><span class="t">La rougeole repart dans de nombreux pays</span>
-          Le recul de la couverture vaccinale la fait flamber, notamment en Amérique du Nord, et la France n’est pas à l’abri, <a href="https://www.lemonde.fr/planete/article/2026/11/27/pourquoi-la-rougeole-maladie-humaine-la-plus-contagieuse-connue-flambe-de-nouveau-dans-de-nombreux-pays_6815908_3244.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Cancer</span><span class="t">Feu vert au Rasonque contre le cancer du pancréas</span>
+          La Haute Autorité de santé est favorable au remboursement : la molécule, le daraxonrasib, pourrait être disponible dès janvier et remboursée à 100 %, <a href="https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html">d’après Le Monde</a>.</article>
+        <article><span class="tag">Épidémies</span><span class="t">La grippe marque le pas, la bronchiolite progresse</span>
+          Du 21 au 27 décembre, le recours aux soins pour grippe a baissé en ville et s’est stabilisé à l’hôpital, et le Covid recule, <a href="https://www.lemonde.fr/sante/article/2026/12/30/l-epidemie-de-grippe-marque-le-pas-en-france-le-covid-recule-mais-la-bronchiolite-continue-sa-progression_6826619_1651302.html">selon Le Monde</a>.</article>
+        <article><span class="tag">Santé publique</span><span class="t">Une plateforme pour les malades du Covid long</span>
+          Cinq ans après la loi qui l’a créée, le dispositif d’information et de suivi voit le jour, <a href="https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html">rapporte franceinfo</a>.</article>
       </div>
     </div>
   </section>
 
   <section>
     <h2>Culture</h2>
-    <div class="themes culture">
-      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« Fatherland », de Pawel Pawlikowski</span>
-        Sandra Hüller y incarne la fille de Thomas Mann dans un road-movie sur le retour de l’écrivain en Allemagne, <a href="https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-le-retour-de-thomas-mann-et-de-sa-fille-en-allemagne-dans-un-road-movie-dechirant-du-realisateur-polonais-pawel-pawlikowski-avec-sandra-huller_8301675.html">selon franceinfo culture</a>.</article></div>
-      <div class="theme"><article><span class="tag">Livres</span><span class="t">Peter Handke revient au récit familial</span>
-        « La Ballade du dernier client » mêle deuil et dérive dans un roman du Prix Nobel autrichien, <a href="https://www.lemonde.fr/livres/article/2026/11/28/avec-la-ballade-du-dernier-client-peter-handke-revisite-le-recit-familial-a-l-origine-de-sa-vocation-dans-une-histoire-de-deuil-et-de-derive_6816136_3260.html">d’après Le Monde</a>.</article></div>
-      <div class="theme"><article><span class="tag">Musique</span><span class="t">David Hallyday au Zénith de Toulouse</span>
-        La tournée « Requiem pour un fou » s’arrête mardi 1er décembre à Toulouse, <a href="https://www.ladepeche.fr/2026/11/30/interview-david-hallyday-je-suis-a-lage-ou-on-peut-lacher-les-chevaux-13652752.php">rapporte La Dépêche du Midi</a>.</article></div>
+    <div class="themes culture three">
+      <div class="theme"><article><span class="tag">Cinéma</span><span class="t">« You Can See Everything », sur Elizabeth Holmes</span>
+        Le documentaire de Nathan Fielder et Lance Oppenheim, sorti le 30 décembre, plonge dans l’univers de la fondatrice de Theranos, <a href="https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html">selon Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Livres</span><span class="t">« Survivre », l’histoire humaine par la génétique</span>
+        Le généticien Lluis Quintana-Murci y explique comment l’évolution a forgé notre génome, <a href="https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html">d’après Le Monde</a>.</article></div>
+      <div class="theme"><article><span class="tag">Musique</span><span class="t">Angélique Kidjo sort « Hope!! »</span>
+        L’artiste béninoise, invitée de franceinfo toute la semaine, présente son album et ses concerts en France, <a href="https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-et-le-declic-ecologique-de-la-maternite-a-ce-moment-la-je-sais-que-je-dois-prendre-mes-responsabilites_8314788.html">rapporte franceinfo</a>.</article></div>
     </div>
   </section>
 
@@ -377,35 +385,35 @@ a:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
     <div class="fuel">
       <div class="fuel-avg">
         <span class="lbl">SP95-E10 · prix moyen</span>
-        <span class="big">1,921<small> €/L</small></span>
-        <span class="sub">21 stations relevées · 0,188 € d’écart entre la moins chère et la plus chère</span>
+        <span class="big">1,946<small> €/L</small></span>
+        <span class="sub">27 stations relevées · de 1,862 à 2,039 €</span>
       </div>
       <ol class="fuel-top">
-        <li><b>1,811 €</b>222 route de Saint-Simon</li>
-        <li><b>1,836 €</b>168 avenue des États-Unis</li>
-        <li><b>1,846 €</b>36 route de Bayonne</li>
+        <li><b>1,862 €</b>222 route de Saint-Simon</li>
+        <li><b>1,862 €</b>80 route d’Espagne</li>
+        <li><b>1,880 €</b>55 boulevard de Suisse</li>
       </ol>
     </div>
-    <p class="src">Dernière mise à jour des prix à 0h01 ce lundi, <a href="https://www.prix-carburants.gouv.fr/">selon prix-carburants.gouv.fr</a>.</p>
+    <p class="src">Dernière mise à jour à 6h40 ce matin, <a href="https://www.prix-carburants.gouv.fr/">selon prix-carburants.gouv.fr</a>.</p>
   </section>
 
   <section>
     <h2>Marchés</h2>
     <div class="quotes">
-      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 156</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,58 %</span></div>
-      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 297,49</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+1,60 %</span></div>
-      <div class="q"><span class="lbl">Nasdaq</span><span class="big">24 129,50</span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+2,31 %</span></div>
-      <div class="q"><span class="lbl">Euro / dollar</span><span class="big">1,09</span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,49 %</span></div>
-      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">92,26<small> $</small></span>
-        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−3,33 %</span></div>
-      <div class="q"><span class="lbl">Bitcoin</span><span class="big">60 007<small> $</small></span>
-        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+1,16 %</span></div>
+      <div class="q"><span class="lbl">CAC 40</span><span class="big">8 405,01</span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,11 %</span></div>
+      <div class="q"><span class="lbl">S&amp;P 500</span><span class="big">7 331,44</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,84 %</span></div>
+      <div class="q"><span class="lbl">Nasdaq</span><span class="big">24 729,82</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,83 %</span></div>
+      <div class="q"><span class="lbl">Euro / dollar</span><span class="big">1,06</span>
+        <span class="chg down"><svg aria-hidden="true"><use href="#i-down"/></svg>−0,36 %</span></div>
+      <div class="q"><span class="lbl">Pétrole Brent</span><span class="big">87,54<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+0,59 %</span></div>
+      <div class="q"><span class="lbl">Bitcoin</span><span class="big">51 153,68<small> $</small></span>
+        <span class="chg up"><svg aria-hidden="true"><use href="#i-up"/></svg>+6,50 %</span></div>
     </div>
-    <p class="src">Indices : clôtures du vendredi 27 novembre ; euro, Brent et bitcoin : cours de ce lundi vers 7h30 (<a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>). Dimanche, l’OPEP+ a reporté sa décision sur les quotas de production, faute d’accord sur les capacités de chaque pays (<a href="https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html">Le Monde</a>). Information uniquement.</p>
+    <p class="src">Clôtures du mercredi 30 décembre pour le CAC 40 (18h05), le S&amp;P 500 et le Nasdaq ; cours de 7h pour l’euro, le Brent et le bitcoin. Les marchés évoluent alors que Donald Trump envisagerait de nouvelles frappes sur l’Iran (<a href="https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion">France 24</a>). Cotations : <a href="https://www.boursorama.com/bourse/indices/cours/1rPCAC/">Boursorama</a>, <a href="https://www.coindesk.com/price/bitcoin">CoinDesk</a>.</p>
   </section>
 </div></div>
 
